@@ -1,0 +1,3 @@
+# Daily encrypted PostgreSQL backup. Install with: crontab deploy/backup.cron.example
+# Replace paths and secrets before installing.
+30 2 * * * cd /home/USER/apps/APP && DATABASE_URL="postgres://USER:PASS@127.0.0.1:5432/DB" BACKUP_DIR="/home/USER/backups/APP" BACKUP_AGE_RECIPIENT="age1..." bash scripts/backup.sh >> /home/USER/logs/APP-backup.log 2>&1
