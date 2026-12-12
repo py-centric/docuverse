@@ -1,0 +1,25 @@
+#!/usr/bin/env -S cordon run -f
+# Cordon sandbox for docuverse (ADR-L0-SEC-02, ADR-L0-DX-07)
+
+[environment]
+name = "docuverse"
+base_profile = "package-build"
+description = "Isolated Node/TypeScript build and test sandbox for docuverse"
+workdir = "."
+
+[filesystem]
+readonly_mounts = ["/usr", "/lib", "/lib64", "/bin"]
+writable_mounts = []
+masked_binaries = ["/usr/bin/docker", "/usr/bin/podman", "/usr/bin/ssh", "/usr/bin/scp", "/usr/bin/nc", "/usr/bin/socat"]
+masked_dirs = ["~/.ssh", "~/.aws", "~/.gnupg", "~/.kube"]
+
+[network]
+allowed_domains = [
+  "127.0.0.1",
+  "localhost",
+  "registry.npmjs.org",
+]
+denied_domains = ["169.254.169.254", "metadata.google.internal", "pastebin.com", "transfer.sh", "webhook.site", "ngrok.io"]
+
+[runtime]
+cmd = ["task", "test:fast"]

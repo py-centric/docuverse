@@ -1,0 +1,9 @@
+# Smoke contract for docuverse (ADR-L0-DX-07)
+
+## Step 1: Health probe
+GET http://127.0.0.1:3102/api/health
+Expect: 200
+
+## Step 2: Auth is required
+GET http://127.0.0.1:3102/api/content
+Expect: 401
