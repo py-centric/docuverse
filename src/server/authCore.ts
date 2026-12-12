@@ -126,8 +126,7 @@ export function requireAuth(pool: Pool) {
     const publicApi =
       req.path === '/api/health' ||
       req.path === '/api/health/readiness' ||
-      req.path === '/api/auth/login' ||
-      req.path === '/api/public/content';
+      req.path === '/api/auth/login';
     if (publicApi) return next();
     if (!req.path.startsWith('/api/')) return next();
     if (!originAllowed(req)) {
@@ -214,6 +213,33 @@ export function registerAuthRoutes(
       return;
     }
     res.json({ user: auth });
+  });
+
+
+  app.post('/api/auth/password', requireAuth(pool), async (req: AuthedRequest, res: Response) => {
+    const currentPassword = typeof req.body?.currentPassword === 'string' ? req.body.currentPassword : '';
+    const newPassword = typeof req.body?.newPassword === 'string' ? req.body.newPassword : '';
+    if (newPassword.length < 12) {
+      res.status(400).json({ error: 'New password must be at least 12 characters.' });
+      return;
+    }
+    const result = await pool.query('SELECT password_hash FROM users WHERE id = $1', [req.auth?.userId]);
+    const valid = result.rows[0]
+      ? await verifyPassword(result.rows[0].password_hash, currentPassword)
+      : false;
+    if (!valid) {
+      res.status(401).json({ error: 'Current password is incorrect.' });
+      return;
+    }
+    const passwordHash = await hashPassword(newPassword);
+    await pool.query('UPDATE users SET password_hash = $1 WHERE id = $2', [
+      passwordHash,
+      req.auth?.userId,
+    ]);
+    await pool.query('DELETE FROM sessions WHERE user_id = $1', [req.auth?.userId]);
+    const token = await createSession(pool, req.auth!.userId);
+    setCookie(res, token, isProduction);
+    res.json({ ok: true });
   });
 
   app.get('/api/admin/users', requireAuth(pool), requireRole('owner', 'admin'), async (req: AuthedRequest, res: Response) => {
