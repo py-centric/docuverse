@@ -112,3 +112,9 @@ Apache-2.0. Built by PyCentric. Internal use only.
 - `task tea` runs the Tea HTTP smoke contract in `tests/tea/smoke.tea`.
 - `task cordon` validates `.cordon.toml`.
 - `sut.yaml` scopes the Tea HTTP allowlist.
+
+## Team and security
+
+- Team & Roles view for owner and admin users.
+- Self-service password change at `POST /api/auth/password`.
+- Install `deploy/backup.cron.example` for daily encrypted PostgreSQL backups.
