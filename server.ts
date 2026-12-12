@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import express from 'express';
+import { metricsText, observe } from './src/server/obs.ts';
 import { loadContent } from './src/server/contentPipeline';
 import { createPool, databaseReady } from './src/server/db';
 import { ContentRepository } from './src/server/contentRepo';
@@ -128,6 +129,10 @@ async function createServer() {
 
   app.use(secureHeaders(isProduction));
   app.use(express.json({ limit: '2mb' }));
+
+  app.get('/metrics', (_req, res) => {
+    res.type('text/plain').send(metricsText());
+  });
 
   app.get('/api/health', async (_req, res) => {
     const db = await databaseReady(pool);
