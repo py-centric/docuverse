@@ -10,7 +10,8 @@ export type WorkspaceView =
   | 'releases'
   | 'deployments'
   | 'search'
-  | 'admin';
+  | 'admin'
+  | 'team';
 
 export type AccentTheme = 'cobalt' | 'emerald' | 'amber' | 'contrast';
 

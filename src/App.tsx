@@ -20,6 +20,7 @@ import {
   ShieldCheck,
   Star,
   Sun,
+  Users,
   Webhook,
   X,
 } from 'lucide-react';
@@ -53,6 +54,7 @@ import { DocumentationView } from './components/DocumentationView';
 import { LanguageFrameworkGuideView } from './components/LanguageFrameworkGuideView';
 import { SearchModal, SearchWorkspace } from './components/SearchComponents';
 import { AdminContentManager } from './components/AdminContentManager';
+import { TeamAdmin } from './components/TeamAdmin';
 import { useAuth } from './components/AuthGate';
 import {
   MarkdownExportModal,
@@ -145,6 +147,7 @@ const NAV_ITEMS: { id: WorkspaceView; label: string; icon: typeof BookOpen }[] =
   { id: 'stack', label: 'Languages & Frameworks', icon: Layers },
   { id: 'search', label: 'Search Index', icon: Search },
   { id: 'admin', label: 'Admin', icon: ShieldCheck },
+  { id: 'team', label: 'Team & Roles', icon: Users },
 ];
 
 const LazyDiagramsView = lazy(() =>
@@ -153,7 +156,11 @@ const LazyDiagramsView = lazy(() =>
 
 export default function App() {
   const auth = useAuth();
-  const visibleNavItems = NAV_ITEMS.filter((item) => item.id !== 'admin' || auth?.role !== 'viewer');
+  const visibleNavItems = NAV_ITEMS.filter(
+    (item) =>
+      (item.id !== 'admin' || auth?.role !== 'viewer') &&
+      (item.id !== 'team' || auth?.role === 'owner' || auth?.role === 'admin')
+  );
   const [projects, setProjects] = useState<ProjectRepo[]>(GENERATED_PROJECTS);
   const [docPages, setDocPages] = useState<DocPage[]>(GENERATED_DOC_PAGES);
   const [endpoints, setEndpoints] = useState<ApiEndpoint[]>([]);
@@ -1244,6 +1251,8 @@ export default function App() {
           )}
 
           {activeView === 'admin' && <AdminContentManager onChanged={() => void reloadContent()} />}
+
+          {activeView === 'team' && <TeamAdmin />}
 
           {activeView !== 'docs' &&
             activeView !== 'diagrams' &&
