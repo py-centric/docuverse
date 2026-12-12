@@ -1,0 +1,52 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: foss
+          POSTGRES_PASSWORD: foss
+          POSTGRES_DB: docuverse
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U foss -d docuverse"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 20
+    env:
+      DATABASE_URL: postgres://foss:foss@127.0.0.1:5432/docuverse
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+      - name: Install
+        run: bun install --frozen-lockfile
+      - name: Migrate
+        run: bun scripts/migrate.ts
+      - name: Ingest content
+        run: bun scripts/ingest-content.ts
+      - name: Verify generated content is committed
+        run: git diff --exit-code src/data/generatedContent.ts
+      - name: Type check
+        run: bun run lint
+      - name: Test
+        run: bun test
+      - name: Build client
+        run: bun run build
+      - name: Build server
+        run: bun run build:server
+      - name: Dependency audit
+        run: bun audit
+      - name: Zero dash check
+        run: |
+          python3 -c "import pathlib,sys; exts={'.md','.ts','.tsx','.js','.json','.yml','.yaml','.toml','.html','.css'}; skip={'.git','node_modules','dist','dist-server','coverage'}; bad=[str(p) for p in pathlib.Path('.').rglob('*') if p.is_file() and p.suffix in exts and not any(s in p.parts for s in skip) and ('\u2014' in p.read_text(encoding='utf-8',errors='ignore') or '\u2013' in p.read_text(encoding='utf-8',errors='ignore'))]; print(len(bad), 'dash violations'); [print(' -', b) for b in bad]; sys.exit(1 if bad else 0)"
