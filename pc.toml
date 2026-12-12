@@ -1,0 +1,67 @@
+# pc workspace config for Docuverse (inbound FOSS prototype).
+# Managed manually to match ADR-L0-CLI-01/02, ADR-L0-HOST-01, and ADR-L1-UI-01.
+# Strictly adheres to the Zero Unicode Em-Dash policy.
+
+[workspace]
+name = "docuverse"
+version = "0.1.0"
+
+[toolchain]
+task = ">=3.38.0"
+git = ">=2.30.0"
+node = ">=20.0.0"
+bun = ">=1.1.0"
+
+[testing]
+fast_threshold_seconds = 60
+coverage_target = 0.80
+
+[project]
+name = "docuverse"
+version = "0.1.0"
+layer = "L3"
+engagement_tier = "internal"
+license_posture = "osi-permissive"
+license = "Apache-2.0"
+kind = "frontend"
+language = "typescript"
+description = "Multi-project documentation portal and viewer (DocAtlas) with API reference, diagrams, dependency graph, git history, and release views."
+allow_forking = true
+deployment_tier = "tier0-shared"
+tags = ["foss-intake", "docs", "react19", "vite", "static-spa", "tier0"]
+
+[surfaces.ui]
+status = "required"
+target = "react19-vite-m3e"
+
+[surfaces.tui]
+status = "none"
+target = "none"
+
+[surfaces.cli]
+status = "none"
+target = "none"
+
+[surfaces.mcp]
+status = "none"
+target = "none"
+
+[tasks]
+install = "install"
+fmt = "fmt"
+lint = "lint"
+"test:fast" = "test:fast"
+test = "test"
+audit = "audit"
+clean = "clean"
+ci = "ci"
+dev = "dev"
+build = "build"
+"build:server" = "build:server"
+start = "start"
+preview = "preview"
+ingest = "ingest"
+migrate = "migrate"
+bootstrap = "bootstrap"
+tea = "tea"
+cordon = "cordon"

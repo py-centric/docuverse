@@ -1,0 +1,6 @@
+{
+  "name": "DocAtlas",
+  "description": "Multi-project engineering documentation portal with Sphinx, Zensical, and Cargo docs, interactive Mermaid diagrams, dependency graphs, full-text search indexing, version tracking, git history, API auto-generation, offline Markdown export, and deployment rollback controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

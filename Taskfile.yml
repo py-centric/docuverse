@@ -1,0 +1,121 @@
+version: '3'
+
+vars:
+  PORT: '3102'
+
+tasks:
+  default:
+    desc: Display available tasks
+    cmds:
+      - task --list
+
+  install:
+    desc: Install dependencies with the committed lockfile
+    cmds:
+      - bun install --frozen-lockfile
+
+  dev:
+    desc: Run the Express plus Vite dev server with content API
+    cmds:
+      - PORT={{.PORT}} NODE_ENV=development bunx tsx server.ts
+
+  ingest:
+    desc: Regenerate typed content from Markdown
+    cmds:
+      - bun scripts/ingest-content.ts
+
+  bootstrap:
+    desc: Create a tenant and owner user
+    cmds:
+      - bun scripts/bootstrap-tenant.ts
+
+  migrate:
+    desc: Apply PostgreSQL migrations
+    cmds:
+      - bun scripts/migrate.ts
+
+  build:
+    desc: Production client build
+    cmds:
+      - bun scripts/ingest-content.ts
+      - bun run build
+
+  build:server:
+    desc: Compile the server bundle
+    cmds:
+      - bun run build:server
+
+  start:
+    desc: Run the production server
+    cmds:
+      - PORT={{.PORT}} NODE_ENV=production bunx tsx server.ts
+
+  preview:
+    desc: Alias for start
+    cmds:
+      - task: start
+
+  lint:
+    desc: TypeScript type check
+    cmds:
+      - bun run lint
+
+  fmt:
+    desc: Format sources (Biome when available, otherwise no-op check)
+    cmds:
+      - bunx --bun @biomejs/biome format --write src index.html vite.config.ts || true
+
+  test:
+    desc: Run the full test suite
+    cmds:
+      - bun test
+
+  test:fast:
+    desc: Run the fast test suite
+    cmds:
+      - bun test
+
+  tea:
+    desc: Run Tea contract smoke tests
+    cmds:
+      - NO_PROXY=127.0.0.1,localhost TEA_ALLOW_LOOPBACK=true tea run tests/tea/smoke.tea
+
+  cordon:
+    desc: Validate the Cordon sandbox profile
+    cmds:
+      - cordon config validate --file .cordon.toml
+
+  backup:
+    desc: Dump PostgreSQL to an encrypted backup file
+    cmds:
+      - bash scripts/backup.sh
+
+  restore:
+    desc: Restore PostgreSQL from BACKUP_FILE
+    cmds:
+      - bash scripts/restore.sh
+
+  audit:
+    desc: Zero em-dash check plus dependency audit
+    cmds:
+      - >-
+        python3 -c "import pathlib,sys; exts={'.md','.ts','.tsx','.js','.json','.yml','.yaml','.toml','.html','.css','.sql'}; skip={'.git','node_modules','dist','coverage'}; bad=[str(p) for p in pathlib.Path('.').rglob('*') if p.is_file() and p.suffix in exts and not any(s in p.parts for s in skip) and ('\u2014' in p.read_text(encoding='utf-8',errors='ignore') or '\u2013' in p.read_text(encoding='utf-8',errors='ignore'))]; print(len(bad), 'dash violations'); [print(' -', b) for b in bad]; sys.exit(1 if bad else 0)"
+      - bun audit || true
+
+  clean:
+    desc: Remove build output
+    cmds:
+      - rm -rf dist coverage node_modules/.vite
+
+  ci:
+    desc: Local CI pipeline
+    cmds:
+      - task: install
+      - task: migrate
+      - task: ingest
+      - task: lint
+      - task: test
+      - task: build
+      - task: build:server
+      - task: cordon
+      - task: audit
