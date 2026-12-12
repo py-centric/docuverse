@@ -1,0 +1,9 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Documentation fixtures and browser storage keys"
+paths = [
+  '''src/utils/apiSnippetGenerator.test.ts''',
+  '''src/components/DiagramsView.tsx''',
+]
