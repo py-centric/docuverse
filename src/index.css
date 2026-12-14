@@ -36,7 +36,7 @@
   --m3-spring: cubic-bezier(0.2, 0.9, 0.3, 1.12);
 
   --doc-font-size: 15px;
-  --doc-measure: 76ch;
+  --doc-measure: 100%;
 }
 
 .dark {

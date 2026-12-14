@@ -609,10 +609,10 @@ export function DocumentationView({
 
   const gridClassName =
     layout === 'standard'
-      ? 'grid grid-cols-1 xl:grid-cols-[1fr_280px] gap-8 items-start'
+      ? 'grid grid-cols-1 xl:grid-cols-[minmax(0,1fr)_280px] gap-6 items-start'
       : layout === 'split'
-      ? 'grid grid-cols-1 xl:grid-cols-[1fr_1fr] gap-8 items-start'
-      : 'max-w-3xl mx-auto';
+      ? 'grid grid-cols-1 xl:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] gap-6 items-start'
+      : 'w-full max-w-[94%] mx-auto';
 
   return (
     <div data-layout-mode={layout}>
@@ -987,7 +987,7 @@ export function DocumentationView({
             <h1 className="text-2xl sm:text-3xl font-extrabold tracking-[-0.025em] text-slate-900 dark:text-slate-50">
               {activeDoc.title}
             </h1>
-            <p className="mt-3 text-[15px] leading-relaxed text-slate-600 dark:text-slate-300 max-w-3xl">
+            <p className="mt-3 text-[15px] leading-relaxed text-slate-600 dark:text-slate-300 max-w-none">
               {snapshot.summary}
             </p>
 

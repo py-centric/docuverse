@@ -111,7 +111,7 @@ const DEFAULT_THEME: ThemePreferences = {
   mode: 'light',
   accent: 'cobalt',
   fontScale: 'standard',
-  measure: 'standard',
+  measure: 'wide',
   layout: 'standard',
 };
 
@@ -126,7 +126,7 @@ function loadThemePrefs(): ThemePreferences {
       mode: parsed.mode === 'dark' ? 'dark' : 'light',
       accent: parsed.accent ?? 'cobalt',
       fontScale: parsed.fontScale ?? 'standard',
-      measure: parsed.measure ?? 'standard',
+      measure: parsed.measure ?? 'wide',
       layout,
     };
   } catch {
@@ -320,7 +320,7 @@ export default function App() {
     );
     root.style.setProperty(
       '--doc-measure',
-      themePrefs.measure === 'wide' ? '100%' : '76ch'
+      themePrefs.measure === 'wide' ? '100%' : 'min(100%, 108ch)'
     );
     try {
       localStorage.setItem(THEME_STORAGE_KEY, JSON.stringify(themePrefs));
@@ -1253,11 +1253,7 @@ export default function App() {
         </header>
 
         {/* Active Workspace Viewport */}
-        <main
-          className={`flex-1 w-full ${
-            isSplitDoc ? 'max-w-[1380px]' : 'max-w-[1220px]'
-          } mx-auto px-4 sm:px-7 py-6`}
-        >
+        <main className="flex-1 w-full max-w-[96%] mx-auto px-3 sm:px-5 py-5">
           {activeView === 'docs' && (
             <DocumentationView
               projects={projects}
