@@ -206,6 +206,13 @@ export default function App() {
   const [gitProjectFilter, setGitProjectFilter] = useState<string>('all');
 
   const [themePrefs, setThemePrefs] = useState<ThemePreferences>(loadThemePrefs);
+  const [calmMode, setCalmMode] = useState<boolean>(() => {
+    try {
+      return localStorage.getItem('pycentric_calm_mode') === 'true';
+    } catch {
+      return false;
+    }
+  });
   const [desktopPreferences, setDesktopPreferences] = useState<DocuverseDesktopPreferences>(
     () => createDefaultPreferences(isTauriRuntime()),
   );
@@ -321,6 +328,17 @@ export default function App() {
       // Ignore storage write errors in restricted iframes
     }
   }, [themePrefs]);
+
+  useEffect(() => {
+    if (typeof document !== 'undefined') {
+      document.documentElement.dataset.calm = calmMode ? 'true' : 'false';
+    }
+    try {
+      localStorage.setItem('pycentric_calm_mode', String(calmMode));
+    } catch {
+      // Ignore storage write errors
+    }
+  }, [calmMode]);
 
   // Persist page feedback items
   useEffect(() => {
@@ -1017,6 +1035,18 @@ export default function App() {
 
       {/* Bottom Theme & Dark Mode Controls */}
       <div className="p-3.5 border-t border-slate-200/60 dark:border-white/10 flex items-center gap-2 shrink-0">
+        <button
+          type="button"
+          data-testid="sidebar-calm-toggle"
+          aria-pressed={calmMode}
+          onClick={() => setCalmMode((c) => !c)}
+          title="Toggle Calm Mode (reduced motion and softer contrast)"
+          className={`inline-flex items-center justify-center px-3 py-2 text-xs font-semibold rounded-full glass-inset m3-interactive whitespace-nowrap ${
+            calmMode ? 'text-emerald-600 dark:text-emerald-300 ring-1 ring-emerald-500/40' : 'text-slate-700 dark:text-slate-200'
+          }`}
+        >
+          {calmMode ? 'Calm On' : 'Calm'}
+        </button>
         <button
           type="button"
           onClick={() => setThemeModalOpen(true)}

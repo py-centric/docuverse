@@ -37,16 +37,22 @@ export function AuthGate({
   publicPage?: ReactNode;
 }) {
   const desktop = isTauriRuntime();
-  const [user, setUser] = useState<AuthUser | null>(desktop ? LOCAL_DESKTOP_USER : null);
+  const isDevLocal =
+    !desktop &&
+    typeof window !== 'undefined' &&
+    (['127.0.0.1', 'localhost'].includes(window.location.hostname) || import.meta.env.DEV) &&
+    sessionStorage.getItem('docuverse_dev_logged_out') !== '1';
+  const autoLocalUser = desktop || isDevLocal;
+  const [user, setUser] = useState<AuthUser | null>(autoLocalUser ? LOCAL_DESKTOP_USER : null);
   const [showLogin, setShowLogin] = useState(false);
-  const [loading, setLoading] = useState(!desktop);
+  const [loading, setLoading] = useState(!autoLocalUser);
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
 
   const load = async () => {
-    if (desktop) {
+    if (desktop || isDevLocal) {
       setUser(LOCAL_DESKTOP_USER);
       setLoading(false);
       return;
@@ -96,6 +102,11 @@ export function AuthGate({
   const logout = async () => {
     if (desktop) {
       setUser(LOCAL_DESKTOP_USER);
+      return;
+    }
+    if (typeof window !== 'undefined' && ['127.0.0.1', 'localhost'].includes(window.location.hostname)) {
+      sessionStorage.setItem('docuverse_dev_logged_out', '1');
+      setUser(null);
       return;
     }
     await fetch('/api/auth/logout', { method: 'POST' });
