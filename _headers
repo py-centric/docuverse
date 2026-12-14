@@ -1,0 +1,8 @@
+# Docuverse root security headers (static fallback)
+#
+# Zero-CDN policy: default-src 'self'. Same-origin resources only; no
+# third-party CDN hosts.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'

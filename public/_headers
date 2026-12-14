@@ -1,0 +1,11 @@
+# Docuverse - Cloudflare Pages security headers
+#
+# Publish directory: dist/ (Vite outDir). Vite copies public/ into the dist
+# root, so this file is served as dist/_headers on every Pages deployment.
+#
+# Zero-CDN policy: default-src 'self'. Scripts, styles, images, fonts, and
+# connections are same-origin only. No third-party CDN hosts are permitted.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
