@@ -24,6 +24,16 @@ tasks:
     cmds:
       - bun scripts/ingest-content.ts
 
+  docs:register:
+    desc: Register one docs.manifest.json with Docuverse
+    cmds:
+      - bun scripts/register-docs.ts {{.CLI_ARGS}}
+
+  docs:register:all:
+    desc: Register every manifest in docs.registry.json
+    cmds:
+      - bun scripts/register-docs.ts
+
   bootstrap:
     desc: Create a tenant and owner user
     cmds:

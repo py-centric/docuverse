@@ -15,8 +15,10 @@ import {
   Network,
   Palette,
   RefreshCw,
+  FolderGit2,
   Rocket,
   Search,
+  Settings2,
   ShieldCheck,
   Star,
   Sun,
@@ -55,7 +57,17 @@ import { LanguageFrameworkGuideView } from './components/LanguageFrameworkGuideV
 import { SearchModal, SearchWorkspace } from './components/SearchComponents';
 import { AdminContentManager } from './components/AdminContentManager';
 import { TeamAdmin } from './components/TeamAdmin';
+import { LocalWorkspaceView } from './components/LocalWorkspaceView';
+import { ProjectCockpitView } from './components/ProjectCockpitView';
+import { PreferencesModal } from './components/PreferencesModal';
 import { useAuth } from './components/AuthGate';
+import {
+  createDefaultPreferences,
+  isTauriRuntime,
+  loadPreferences,
+  savePreferences,
+  type DocuverseDesktopPreferences,
+} from './utils/desktopPreferences';
 import {
   MarkdownExportModal,
   ThemeCustomizerModal,
@@ -143,6 +155,8 @@ function loadRecentlyViewed(): RecentlyViewedItem[] {
 
 const NAV_ITEMS: { id: WorkspaceView; label: string; icon: typeof BookOpen }[] = [
   { id: 'docs', label: 'Documentation', icon: BookOpen },
+  { id: 'cockpit', label: 'Project Cockpit', icon: Boxes },
+  { id: 'workspace', label: 'Local Workspace', icon: FolderGit2 },
   { id: 'diagrams', label: 'Diagrams', icon: GitGraph },
   { id: 'stack', label: 'Languages & Frameworks', icon: Layers },
   { id: 'search', label: 'Search Index', icon: Search },
@@ -187,6 +201,10 @@ export default function App() {
   const [gitProjectFilter, setGitProjectFilter] = useState<string>('all');
 
   const [themePrefs, setThemePrefs] = useState<ThemePreferences>(loadThemePrefs);
+  const [desktopPreferences, setDesktopPreferences] = useState<DocuverseDesktopPreferences>(
+    () => createDefaultPreferences(isTauriRuntime()),
+  );
+  const [preferencesOpen, setPreferencesOpen] = useState(false);
   const [feedbackItems, setFeedbackItems] = useState<DocFeedbackItem[]>(loadFeedbackItems);
   const [recentlyViewed, setRecentlyViewed] =
     useState<RecentlyViewedItem[]>(loadRecentlyViewed);
@@ -260,6 +278,20 @@ export default function App() {
   useEffect(() => {
     void reloadContent();
   }, [reloadContent]);
+
+  useEffect(() => {
+    let active = true;
+    void loadPreferences()
+      .then((stored) => {
+        if (active) setDesktopPreferences(stored);
+      })
+      .catch(() => {
+        // Keep runtime defaults when the preference file is unavailable.
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
 
   // Apply light/dark class, accent theme, and typography variables to root HTML
   useEffect(() => {
@@ -1119,6 +1151,17 @@ export default function App() {
               </kbd>
             </button>
 
+            <button
+              type="button"
+              onClick={() => setPreferencesOpen(true)}
+              aria-label="Open desktop preferences"
+              title="Desktop preferences"
+              className="inline-flex items-center justify-center w-8 h-8 sm:w-auto sm:h-auto sm:px-2.5 sm:py-2 rounded-full glass-inset text-slate-700 dark:text-slate-200 hover:bg-white/80 dark:hover:bg-white/10 m3-interactive"
+            >
+              <Settings2 className="w-3.5 h-3.5" aria-hidden="true" />
+              <span className="hidden lg:inline ml-1.5">Preferences</span>
+            </button>
+
             {/* Material 3 Expressive Liquid Glass Dark Mode Toggle */}
             <button
               type="button"
@@ -1210,6 +1253,15 @@ export default function App() {
             />
           )}
 
+          {activeView === 'cockpit' && <ProjectCockpitView />}
+
+          {activeView === 'workspace' && (
+            <LocalWorkspaceView
+              preferences={desktopPreferences}
+              onOpenPreferences={() => setPreferencesOpen(true)}
+            />
+          )}
+
           {activeView === 'diagrams' && (
             <Suspense
               fallback={
@@ -1255,6 +1307,8 @@ export default function App() {
           {activeView === 'team' && <TeamAdmin />}
 
           {activeView !== 'docs' &&
+            activeView !== 'cockpit' &&
+            activeView !== 'workspace' &&
             activeView !== 'diagrams' &&
             activeView !== 'stack' &&
             activeView !== 'search' &&
@@ -1334,6 +1388,20 @@ export default function App() {
         }
         onRenameCollection={handleRenameCollection}
         onDeleteCollection={handleDeleteCollection}
+      />
+
+      <PreferencesModal
+        isOpen={preferencesOpen}
+        preferences={desktopPreferences}
+        onSave={(next) => {
+          setDesktopPreferences(next);
+          void savePreferences(next)
+            .then((stored) => setDesktopPreferences(stored))
+            .catch(() => {
+              // Keep the in-session value if disk persistence is unavailable.
+            });
+        }}
+        onClose={() => setPreferencesOpen(false)}
       />
     </div>
   );

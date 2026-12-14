@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
 import DOMPurify from 'dompurify';
-import mermaid from 'mermaid';
 import {
   Activity,
   ArrowDownLeft,
@@ -70,6 +69,24 @@ const ACCENT_HEX: Record<
 };
 
 const INITIAL_VIEWPORT: ViewportTransform = { zoom: 1, pan: { x: 0, y: 0 } };
+
+interface MermaidApi {
+  initialize(options: unknown): void;
+  render(id: string, code: string): Promise<{ svg: string }>;
+}
+
+// Lazily load the heavy Mermaid runtime (and its ELK layout dependency) only
+// when a diagram is actually rendered, keeping the initial client bundle lean.
+let mermaidModulePromise: Promise<MermaidApi> | null = null;
+async function loadMermaid(): Promise<MermaidApi> {
+  if (!mermaidModulePromise) {
+    mermaidModulePromise = import('mermaid').then(
+      (module) =>
+        ((module as { default?: unknown }).default ?? module) as MermaidApi,
+    );
+  }
+  return mermaidModulePromise;
+}
 
 export function MermaidRenderer({
   code,
@@ -368,68 +385,73 @@ export function MermaidRenderer({
     let active = true;
     const palette = ACCENT_HEX[accent];
 
-    mermaid.initialize({
-      startOnLoad: false,
-      securityLevel: 'strict',
-      theme: 'base',
-      fontFamily: 'Public Sans, sans-serif',
-      themeVariables: darkMode
-        ? {
-            darkMode: true,
-            background: '#0f172a',
-            primaryColor: palette.softDark,
-            primaryTextColor: '#f1f5f9',
-            primaryBorderColor: palette.dark,
-            lineColor: '#94a3b8',
-            secondaryColor: '#1e293b',
-            tertiaryColor: '#111827',
-            noteBkgColor: '#1e293b',
-            noteTextColor: '#e2e8f0',
-            noteBorderColor: '#334155',
-            actorBkg: '#1e293b',
-            actorBorder: palette.dark,
-            actorTextColor: '#f8fafc',
-            signalColor: '#cbd5e1',
-            signalTextColor: '#f8fafc',
-          }
-        : {
-            darkMode: false,
-            background: '#ffffff',
-            primaryColor: palette.softLight,
-            primaryTextColor: '#0f172a',
-            primaryBorderColor: palette.light,
-            lineColor: '#475569',
-            secondaryColor: '#f8fafc',
-            tertiaryColor: '#f1f5f9',
-            noteBkgColor: '#f8fafc',
-            noteTextColor: '#0f172a',
-            noteBorderColor: '#cbd5e1',
-            actorBkg: '#f8fafc',
-            actorBorder: palette.light,
-            actorTextColor: '#0f172a',
-            signalColor: '#334155',
-            signalTextColor: '#0f172a',
-          },
-    });
+    (async () => {
+      const mermaid = await loadMermaid();
+      if (!active) return;
 
-    const renderId = `mmd_${uniqueId}_${Date.now()}`;
-    const trimmedCode = code.trim();
-    const targetDiagramKey = fitKey;
-    mermaid
-      .render(renderId, trimmedCode)
-      .then(({ svg }) => {
-        if (active) {
-          setRenderedSvg({ diagramKey: targetDiagramKey, code: trimmedCode, svg });
-          setError(null);
-        }
-      })
-      .catch((err: unknown) => {
-        if (active) {
-          const msg =
-            err instanceof Error ? err.message : 'Unable to parse Mermaid diagram syntax.';
-          setError(msg);
-        }
+      mermaid.initialize({
+        startOnLoad: false,
+        securityLevel: 'strict',
+        theme: 'base',
+        fontFamily: 'Public Sans, sans-serif',
+        themeVariables: darkMode
+          ? {
+              darkMode: true,
+              background: '#0f172a',
+              primaryColor: palette.softDark,
+              primaryTextColor: '#f1f5f9',
+              primaryBorderColor: palette.dark,
+              lineColor: '#94a3b8',
+              secondaryColor: '#1e293b',
+              tertiaryColor: '#111827',
+              noteBkgColor: '#1e293b',
+              noteTextColor: '#e2e8f0',
+              noteBorderColor: '#334155',
+              actorBkg: '#1e293b',
+              actorBorder: palette.dark,
+              actorTextColor: '#f8fafc',
+              signalColor: '#cbd5e1',
+              signalTextColor: '#f8fafc',
+            }
+          : {
+              darkMode: false,
+              background: '#ffffff',
+              primaryColor: palette.softLight,
+              primaryTextColor: '#0f172a',
+              primaryBorderColor: palette.light,
+              lineColor: '#475569',
+              secondaryColor: '#f8fafc',
+              tertiaryColor: '#f1f5f9',
+              noteBkgColor: '#f8fafc',
+              noteTextColor: '#0f172a',
+              noteBorderColor: '#cbd5e1',
+              actorBkg: '#f8fafc',
+              actorBorder: palette.light,
+              actorTextColor: '#0f172a',
+              signalColor: '#334155',
+              signalTextColor: '#0f172a',
+            },
       });
+
+      const renderId = `mmd_${uniqueId}_${Date.now()}`;
+      const trimmedCode = code.trim();
+      const targetDiagramKey = fitKey;
+      mermaid
+        .render(renderId, trimmedCode)
+        .then(({ svg }) => {
+          if (active) {
+            setRenderedSvg({ diagramKey: targetDiagramKey, code: trimmedCode, svg });
+            setError(null);
+          }
+        })
+        .catch((err: unknown) => {
+          if (active) {
+            const msg =
+              err instanceof Error ? err.message : 'Unable to parse Mermaid diagram syntax.';
+            setError(msg);
+          }
+        });
+    })();
 
     return () => {
       active = false;

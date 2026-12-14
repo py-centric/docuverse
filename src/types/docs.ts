@@ -2,6 +2,8 @@ export type DocEngine = 'zensical' | 'sphinx' | 'cargo' | 'openapi';
 
 export type WorkspaceView =
   | 'docs'
+  | 'workspace'
+  | 'cockpit'
   | 'api'
   | 'diagrams'
   | 'stack'

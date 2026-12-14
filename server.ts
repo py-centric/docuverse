@@ -4,10 +4,11 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import express from 'express';
-import { metricsText, observe } from './src/server/obs.ts';
+import { metricsText, observe, recordAdrRecords, recordApiOperations, recordArchitectureNodes, recordDocument, recordDocsRender, recordRegistrySource, recordSearch, setRegistryProjects } from './src/server/obs.ts';
 import { loadContent } from './src/server/contentPipeline';
 import { createPool, databaseReady } from './src/server/db';
 import { ContentRepository } from './src/server/contentRepo';
+import { loadRegistry } from './src/server/registry';
 import { registerAuthRoutes, requireAuth, requireRole, type AuthedRequest } from './src/server/authCore';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -17,6 +18,10 @@ const PORT = Number(process.env.PORT) || 3102;
 const CONTENT_ROOT = process.env.DOCUVERSE_CONTENT_DIR
   ? path.resolve(process.env.DOCUVERSE_CONTENT_DIR)
   : path.resolve(process.cwd(), 'content');
+const DIST_ROOT = process.env.DOCUVERSE_DIST_DIR
+  ? path.resolve(process.env.DOCUVERSE_DIST_DIR)
+  : path.resolve(process.cwd(), 'dist');
+const REGISTRY_FILE = path.resolve(process.cwd(), 'content/registry/projects.json');
 const ACCESS_USER = process.env.ACCESS_USER?.trim() ?? '';
 const ACCESS_PASSWORD = process.env.ACCESS_PASSWORD ?? '';
 const ADMIN_TOKEN = process.env.ADMIN_TOKEN?.trim() ?? '';
@@ -129,10 +134,44 @@ async function createServer() {
 
   app.use(secureHeaders(isProduction));
   app.use(express.json({ limit: '2mb' }));
+  app.use(observe);
 
   app.get('/metrics', (_req, res) => {
     res.type('text/plain').send(metricsText());
   });
+
+  function relativizeMarkdownPaths(
+    registry: ReturnType<typeof loadRegistry>,
+  ): ReturnType<typeof loadRegistry> {
+    if (!registry) return registry;
+    return {
+      ...registry,
+      projects: registry.projects.map((project) => {
+        const root = project.root.endsWith(path.sep)
+          ? project.root.slice(0, -path.sep.length)
+          : project.root;
+        const markdown = project.markdown
+          ? {
+              ...project.markdown,
+              files: project.markdown.files.map((file) => {
+                let relativized = file.path;
+                try {
+                  if (root && file.path.startsWith(root + path.sep)) {
+                    relativized = file.path.slice(root.length + path.sep.length);
+                  } else if (root && file.path === root) {
+                    relativized = '.';
+                  }
+                } catch {
+                  // Leave the path unchanged if relativization fails.
+                }
+                return { ...file, path: relativized };
+              }),
+            }
+          : project.markdown;
+        return { ...project, markdown, root: '.' };
+      }),
+    };
+  }
 
   app.get('/api/health', async (_req, res) => {
     const db = await databaseReady(pool);
@@ -173,7 +212,49 @@ async function createServer() {
   });
 
   registerAuthRoutes(app, pool, isProduction);
+
+  // Public counters the client increments for telemetry (no session required).
+  app.post('/api/metrics/docs-render', (_req, res) => {
+    recordDocsRender();
+    res.status(204).end();
+  });
+
+  app.post('/api/metrics/search', (_req, res) => {
+    recordSearch();
+    res.status(204).end();
+  });
+
   app.use(requireAuth(pool));
+
+  app.get('/api/registry', async (_req, res) => {
+    const registry = loadRegistry(REGISTRY_FILE);
+    if (!registry) {
+      res.status(404).json({
+        error: 'REGISTRY_NOT_FOUND',
+        detail: 'Run bun scripts/register-docs.ts to build content/registry/projects.json.',
+      });
+      return;
+    }
+    setRegistryProjects(registry.projects.length);
+    for (const project of registry.projects) {
+      for (const source of project.sources) {
+        recordRegistrySource(source.status);
+      }
+      if (project.architecture) {
+        recordArchitectureNodes(project.project.id, project.architecture.nodeCount);
+      }
+      if (project.openapi) {
+        recordApiOperations(project.project.id, project.openapi.operationCount);
+      }
+      if (project.adrs) {
+        recordAdrRecords(project.project.id, project.adrs.total);
+      }
+      if (project.markdown) {
+        recordDocument(project.project.id, project.markdown.totalFiles);
+      }
+    }
+    res.json(relativizeMarkdownPaths(registry));
+  });
 
   app.get('/api/content', async (req, res) => {
     try {
@@ -182,7 +263,12 @@ async function createServer() {
       if (tenantId !== 'default' && (await repository.count()) === 0) {
         await repository.sync(loadContent(CONTENT_ROOT));
       }
-      res.json(await repository.getBundle());
+      const bundle = await repository.getBundle();
+      for (const project of bundle.projects) {
+        const projectDocs = bundle.docs.filter((doc) => doc.projectId === project.id);
+        recordDocument(project.id, projectDocs.length);
+      }
+      res.json(bundle);
     } catch {
       res.status(503).json({ error: 'Content store unavailable.' });
     }
@@ -292,10 +378,9 @@ async function createServer() {
     });
     app.use(vite.middlewares);
   } else {
-    const distDir = path.resolve(__dirname, 'dist');
-    app.use(express.static(distDir));
+    app.use(express.static(DIST_ROOT));
     app.get('*', (_req, res) => {
-      res.sendFile(path.join(distDir, 'index.html'));
+      res.sendFile(path.join(DIST_ROOT, 'index.html'));
     });
   }
 

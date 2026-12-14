@@ -1,4 +1,5 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
+import { isTauriRuntime } from '../utils/desktopPreferences';
 
 export type Role = 'owner' | 'admin' | 'editor' | 'viewer';
 
@@ -14,6 +15,16 @@ export interface AuthUser {
 
 const AuthContext = createContext<AuthUser | null>(null);
 
+const LOCAL_DESKTOP_USER: AuthUser = {
+  userId: 'desktop-local-owner',
+  tenantId: 'desktop-local',
+  tenantSlug: 'desktop-local',
+  tenantName: 'Local Desktop',
+  email: 'local@desktop',
+  role: 'owner',
+  isPlatformAdmin: true,
+};
+
 export function useAuth(): AuthUser | null {
   return useContext(AuthContext);
 }
@@ -25,15 +36,21 @@ export function AuthGate({
   children: ReactNode;
   publicPage?: ReactNode;
 }) {
-  const [user, setUser] = useState<AuthUser | null>(null);
+  const desktop = isTauriRuntime();
+  const [user, setUser] = useState<AuthUser | null>(desktop ? LOCAL_DESKTOP_USER : null);
   const [showLogin, setShowLogin] = useState(false);
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(!desktop);
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
 
   const load = async () => {
+    if (desktop) {
+      setUser(LOCAL_DESKTOP_USER);
+      setLoading(false);
+      return;
+    }
     try {
       const response = await fetch('/api/auth/me');
       if (response.ok) {
@@ -51,7 +68,7 @@ export function AuthGate({
 
   useEffect(() => {
     void load();
-  }, []);
+  }, [desktop]);
 
   const login = async (event: React.FormEvent) => {
     event.preventDefault();
@@ -77,6 +94,10 @@ export function AuthGate({
   };
 
   const logout = async () => {
+    if (desktop) {
+      setUser(LOCAL_DESKTOP_USER);
+      return;
+    }
     await fetch('/api/auth/logout', { method: 'POST' });
     setUser(null);
   };
@@ -171,9 +192,15 @@ export function AuthGate({
           {user.tenantName} · {user.email}
         </span>
         <span className="rounded-full bg-white/15 px-1.5 py-0.5 uppercase">{user.role}</span>
-        <button type="button" onClick={() => void logout()} className="underline">
-          Sign out
-        </button>
+        {desktop ? (
+          <span className="rounded-full bg-emerald-400/20 px-1.5 py-0.5 text-emerald-200">
+            offline
+          </span>
+        ) : (
+          <button type="button" onClick={() => void logout()} className="underline">
+            Sign out
+          </button>
+        )}
       </div>
     </AuthContext.Provider>
   );

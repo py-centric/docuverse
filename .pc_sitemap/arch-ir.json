@@ -1,0 +1,4356 @@
+{
+  "schema_version": "pc-sitemap.arch/v1",
+  "generated_at": "2026-12-12T15:19:31.862437412Z",
+  "provenance": {
+    "root": "/home/v/Projects/tmp/docuverse",
+    "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617",
+    "dirty": true
+  },
+  "nodes": [
+    {
+      "id": "screen:/app",
+      "kind": "CLIENT_SCREEN",
+      "label": "/App",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "App.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/App",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 40,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/admincontentmanager",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/AdminContentManager",
+      "trust_zone": "ADMIN",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/AdminContentManager.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/AdminContentManager",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 136,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/apiratelimitssection",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/ApiRateLimitsSection",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/ApiRateLimitsSection.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/ApiRateLimitsSection",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 232,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/apireferenceview",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/ApiReferenceView",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/ApiReferenceView.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/ApiReferenceView",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 328,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/apiversiondiffviewer",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/ApiVersionDiffViewer",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/ApiVersionDiffViewer.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/ApiVersionDiffViewer",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 424,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/authgate",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/AuthGate",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/AuthGate.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/AuthGate",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 520,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/blueprintcanvasviewport",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/BlueprintCanvasViewport",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/BlueprintCanvasViewport.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/BlueprintCanvasViewport",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 616,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/bookmarkcontrols",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/BookmarkControls",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/BookmarkControls.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/BookmarkControls",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 712,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/dependencygraphview",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/DependencyGraphView",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/DependencyGraphView.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/DependencyGraphView",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 808,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/deploymentsview",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/DeploymentsView",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/DeploymentsView.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/DeploymentsView",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 904,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/diagramlayerbreadcrumbs",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/DiagramLayerBreadcrumbs",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/DiagramLayerBreadcrumbs.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/DiagramLayerBreadcrumbs",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 1000,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/diagrammarkdownbadgepanel",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/DiagramMarkdownBadgePanel",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/DiagramMarkdownBadgePanel.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/DiagramMarkdownBadgePanel",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 1096,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/diagramminimap",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/DiagramMiniMap",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/DiagramMiniMap.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/DiagramMiniMap",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 1192,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/diagramnodenotespanel",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/DiagramNodeNotesPanel",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/DiagramNodeNotesPanel.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/DiagramNodeNotesPanel",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 1288,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/diagramsview",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/DiagramsView",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/DiagramsView.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/DiagramsView",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 1384,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/diagramtimelineplayer",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/DiagramTimelinePlayer",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/DiagramTimelinePlayer.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/DiagramTimelinePlayer",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 1480,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/docfeedbackmodal",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/DocFeedbackModal",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/DocFeedbackModal.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/DocFeedbackModal",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 1576,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/documentationview",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/DocumentationView",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/DocumentationView.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/DocumentationView",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 1672,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/githistoryview",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/GitHistoryView",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/GitHistoryView.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/GitHistoryView",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 1768,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/graphapiviewer",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/GraphApiViewer",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/GraphApiViewer.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/GraphApiViewer",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 1864,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/jsonschematree",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/JsonSchemaTree",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/JsonSchemaTree.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/JsonSchemaTree",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 1960,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/keyboardshortcutsmodal",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/KeyboardShortcutsModal",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/KeyboardShortcutsModal.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/KeyboardShortcutsModal",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 2056,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/languageframeworkguideview",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/LanguageFrameworkGuideView",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/LanguageFrameworkGuideView.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/LanguageFrameworkGuideView",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 2152,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/localworkspaceview",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/LocalWorkspaceView",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/LocalWorkspaceView.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/LocalWorkspaceView",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 2248,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/mermaidrenderer",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/MermaidRenderer",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/MermaidRenderer.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/MermaidRenderer",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 2344,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/openapispecviewer",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/OpenApiSpecViewer",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/OpenApiSpecViewer.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/OpenApiSpecViewer",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 2440,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/overlays",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/Overlays",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/Overlays.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/Overlays",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 2536,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/pdfreaderpreviewpanel",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/PdfReaderPreviewPanel",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/PdfReaderPreviewPanel.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/PdfReaderPreviewPanel",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 2632,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/preferencesmodal",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/PreferencesModal",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/PreferencesModal.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/PreferencesModal",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 2728,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/publiclanding",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/PublicLanding",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/PublicLanding.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/PublicLanding",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 2824,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/releasesview",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/ReleasesView",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/ReleasesView.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/ReleasesView",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 2920,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/searchcomponents",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/SearchComponents",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/SearchComponents.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/SearchComponents",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 3016,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/teamadmin",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/TeamAdmin",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/TeamAdmin.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/TeamAdmin",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 3112,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/components/visualchangelogpanel",
+      "kind": "CLIENT_SCREEN",
+      "label": "/components/VisualChangelogPanel",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "components/VisualChangelogPanel.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/components/VisualChangelogPanel",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 3208,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/data/generatedcontent",
+      "kind": "CLIENT_SCREEN",
+      "label": "/data/generatedContent",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "data/generatedContent.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/data/generatedContent",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 3304,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/data/portaldata",
+      "kind": "CLIENT_SCREEN",
+      "label": "/data/portalData",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "data/portalData.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/data/portalData",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 3400,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/main",
+      "kind": "CLIENT_SCREEN",
+      "label": "/main",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "main.tsx",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/main",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 3496,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/server/authcore",
+      "kind": "CLIENT_SCREEN",
+      "label": "/server/authCore",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "server/authCore.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/server/authCore",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 3592,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/server/contentpipeline",
+      "kind": "CLIENT_SCREEN",
+      "label": "/server/contentPipeline",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "server/contentPipeline.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/server/contentPipeline",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 3688,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/server/contentpipeline.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/server/contentPipeline.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "server/contentPipeline.test.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/server/contentPipeline.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 3784,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/server/contentrepo",
+      "kind": "CLIENT_SCREEN",
+      "label": "/server/contentRepo",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "server/contentRepo.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/server/contentRepo",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 3880,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/server/contentrepo.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/server/contentRepo.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "server/contentRepo.test.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/server/contentRepo.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 3976,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/server/db",
+      "kind": "CLIENT_SCREEN",
+      "label": "/server/db",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "server/db.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/server/db",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 4072,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/server/obs",
+      "kind": "CLIENT_SCREEN",
+      "label": "/server/obs",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "server/obs.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/server/obs",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 4168,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/types/docs",
+      "kind": "CLIENT_SCREEN",
+      "label": "/types/docs",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "types/docs.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/types/docs",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 4264,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/apiratelimits",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/apiRateLimits",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/apiRateLimits.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/apiRateLimits",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 4360,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/apiratelimits.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/apiRateLimits.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/apiRateLimits.test.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/apiRateLimits.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 4456,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/apiresponseschemas",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/apiResponseSchemas",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/apiResponseSchemas.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/apiResponseSchemas",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 4552,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/apiresponseschemas.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/apiResponseSchemas.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/apiResponseSchemas.test.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/apiResponseSchemas.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 4648,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/apisnippetgenerator",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/apiSnippetGenerator",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/apiSnippetGenerator.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/apiSnippetGenerator",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 4744,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/apisnippetgenerator.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/apiSnippetGenerator.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/apiSnippetGenerator.test.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/apiSnippetGenerator.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 4840,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/apispecbuilders",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/apiSpecBuilders",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/apiSpecBuilders.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/apiSpecBuilders",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 4936,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/apispecbuilders.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/apiSpecBuilders.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/apiSpecBuilders.test.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/apiSpecBuilders.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 5032,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/apiversiondiff",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/apiVersionDiff",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/apiVersionDiff.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/apiVersionDiff",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 5128,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/apiversiondiff.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/apiVersionDiff.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/apiVersionDiff.test.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/apiVersionDiff.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 5224,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/bookmarkcollections",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/bookmarkCollections",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/bookmarkCollections.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/bookmarkCollections",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 5320,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/bookmarkcollections.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/bookmarkCollections.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/bookmarkCollections.test.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/bookmarkCollections.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 5416,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/desktoppreferences",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/desktopPreferences",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/desktopPreferences.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/desktopPreferences",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 5512,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/desktoppreferences.vitest",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/desktopPreferences.vitest",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/desktopPreferences.vitest.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/desktopPreferences.vitest",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 5608,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/diagramembedsnippet",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/diagramEmbedSnippet",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/diagramEmbedSnippet.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/diagramEmbedSnippet",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 5704,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/diagramembedsnippet.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/diagramEmbedSnippet.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/diagramEmbedSnippet.test.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/diagramEmbedSnippet.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 5800,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/diagramexport",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/diagramExport",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/diagramExport.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/diagramExport",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 5896,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/diagramexport.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/diagramExport.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/diagramExport.test.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/diagramExport.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 5992,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/diagramlayerbreadcrumbs",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/diagramLayerBreadcrumbs",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/diagramLayerBreadcrumbs.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/diagramLayerBreadcrumbs",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 6088,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/diagramlayerbreadcrumbs.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/diagramLayerBreadcrumbs.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/diagramLayerBreadcrumbs.test.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/diagramLayerBreadcrumbs.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 6184,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/diagramlibraryutils",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/diagramLibraryUtils",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/diagramLibraryUtils.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/diagramLibraryUtils",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 6280,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/diagramlibraryutils.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/diagramLibraryUtils.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/diagramLibraryUtils.test.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/diagramLibraryUtils.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 6376,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/diagramnodenotes",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/diagramNodeNotes",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/diagramNodeNotes.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/diagramNodeNotes",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 6472,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/diagramnodenotes.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/diagramNodeNotes.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/diagramNodeNotes.test.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/diagramNodeNotes.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 6568,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/diagramtimeline",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/diagramTimeline",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/diagramTimeline.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/diagramTimeline",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 6664,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/diagramtimeline.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/diagramTimeline.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/diagramTimeline.test.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/diagramTimeline.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 6760,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/diagramtooltips",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/diagramTooltips",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/diagramTooltips.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/diagramTooltips",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 6856,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/diagramtooltips.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/diagramTooltips.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/diagramTooltips.test.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/diagramTooltips.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 6952,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/diagramviewport",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/diagramViewport",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/diagramViewport.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/diagramViewport",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 7048,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/diagramviewport.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/diagramViewport.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/diagramViewport.test.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/diagramViewport.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 7144,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/docutils",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/docUtils",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/docUtils.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/docUtils",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 7240,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/docutils.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/docUtils.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/docUtils.test.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/docUtils.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 7336,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/keyboardshortcuts",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/keyboardShortcuts",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/keyboardShortcuts.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/keyboardShortcuts",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 7432,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/keyboardshortcuts.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/keyboardShortcuts.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/keyboardShortcuts.test.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/keyboardShortcuts.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 7528,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/pdfannotations",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/pdfAnnotations",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/pdfAnnotations.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/pdfAnnotations",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 7624,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/pdfannotations.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/pdfAnnotations.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/pdfAnnotations.test.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/pdfAnnotations.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 7720,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/searchindex",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/searchIndex",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/searchIndex.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/searchIndex",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 7816,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/searchindex.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/searchIndex.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/searchIndex.test.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/searchIndex.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 7912,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/stackguideutils",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/stackGuideUtils",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/stackGuideUtils.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/stackGuideUtils",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 8008,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "screen:/utils/stackguideutils.test",
+      "kind": "CLIENT_SCREEN",
+      "label": "/utils/stackGuideUtils.test",
+      "trust_zone": "PUBLIC",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "utils/stackGuideUtils.test.ts",
+          "line_start": 1,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "methods": "GET",
+        "path": "/utils/stackGuideUtils.test",
+        "source_type": "NEXTJS_WEB",
+        "tags": "nextjs,web,frontend"
+      },
+      "layout": {
+        "x": 40,
+        "y": 8104,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    {
+      "id": "table:content_docs",
+      "kind": "TABLE",
+      "label": "content_docs",
+      "trust_zone": "INTERNAL",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "migrations/001_init.sql",
+          "line_start": 7,
+          "line_end": 13,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "columns": "doc_id:TEXT, project_id:TEXT, payload:JSONB, diagrams:JSONB, updated_at:TIMESTAMPTZ",
+        "primary_key": "doc_id"
+      },
+      "layout": {
+        "x": 320,
+        "y": 40,
+        "w": 216,
+        "h": 64,
+        "column": 1
+      }
+    },
+    {
+      "id": "table:content_meta",
+      "kind": "TABLE",
+      "label": "content_meta",
+      "trust_zone": "INTERNAL",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "migrations/001_init.sql",
+          "line_start": 17,
+          "line_end": 20,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "columns": "key:TEXT, value:TEXT",
+        "primary_key": "key"
+      },
+      "layout": {
+        "x": 320,
+        "y": 136,
+        "w": 216,
+        "h": 64,
+        "column": 1
+      }
+    },
+    {
+      "id": "table:content_projects",
+      "kind": "TABLE",
+      "label": "content_projects",
+      "trust_zone": "INTERNAL",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "migrations/001_init.sql",
+          "line_start": 1,
+          "line_end": 5,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "columns": "project_id:TEXT, payload:JSONB, updated_at:TIMESTAMPTZ",
+        "primary_key": "project_id"
+      },
+      "layout": {
+        "x": 320,
+        "y": 232,
+        "w": 216,
+        "h": 64,
+        "column": 1
+      }
+    },
+    {
+      "id": "table:sessions",
+      "kind": "TABLE",
+      "label": "sessions",
+      "trust_zone": "INTERNAL",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "migrations/002_multitenant.sql",
+          "line_start": 24,
+          "line_end": 29,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "columns": "token_hash:CHAR(64), user_id:TEXT, created_at:TIMESTAMPTZ, expires_at:TIMESTAMPTZ",
+        "primary_key": "token_hash"
+      },
+      "layout": {
+        "x": 320,
+        "y": 328,
+        "w": 216,
+        "h": 64,
+        "column": 1
+      }
+    },
+    {
+      "id": "table:tenants",
+      "kind": "TABLE",
+      "label": "tenants",
+      "trust_zone": "INTERNAL",
+      "pii": false,
+      "evidence": [
+        {
+          "file": "migrations/002_multitenant.sql",
+          "line_start": 1,
+          "line_end": 6,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "columns": "id:TEXT, name:TEXT, slug:TEXT, created_at:TIMESTAMPTZ",
+        "primary_key": "id"
+      },
+      "layout": {
+        "x": 320,
+        "y": 424,
+        "w": 216,
+        "h": 64,
+        "column": 1
+      }
+    },
+    {
+      "id": "table:users",
+      "kind": "TABLE",
+      "label": "users",
+      "trust_zone": "INTERNAL",
+      "pii": true,
+      "evidence": [
+        {
+          "file": "migrations/002_multitenant.sql",
+          "line_start": 11,
+          "line_end": 20,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ],
+      "attrs": {
+        "columns": "id:TEXT, tenant_id:TEXT, email:TEXT, password_hash:TEXT, role:TEXT, is_platform_admin:BOOLEAN, disabled:BOOLEAN, created_at:TIMESTAMPTZ",
+        "primary_key": "id"
+      },
+      "layout": {
+        "x": 320,
+        "y": 520,
+        "w": 216,
+        "h": 64,
+        "column": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "table:content_docs",
+      "to": "table:tenants",
+      "kind": "REFERENCES",
+      "provenance": "STATIC",
+      "evidence": [
+        {
+          "file": "migrations/002_multitenant.sql",
+          "line_start": 34,
+          "line_end": 34,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ]
+    },
+    {
+      "from": "table:content_projects",
+      "to": "table:tenants",
+      "kind": "REFERENCES",
+      "provenance": "STATIC",
+      "evidence": [
+        {
+          "file": "migrations/002_multitenant.sql",
+          "line_start": 33,
+          "line_end": 33,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ]
+    },
+    {
+      "from": "table:sessions",
+      "to": "table:users",
+      "kind": "REFERENCES",
+      "provenance": "STATIC",
+      "evidence": [
+        {
+          "file": "migrations/002_multitenant.sql",
+          "line_start": 24,
+          "line_end": 29,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ]
+    },
+    {
+      "from": "table:users",
+      "to": "table:tenants",
+      "kind": "REFERENCES",
+      "provenance": "STATIC",
+      "evidence": [
+        {
+          "file": "migrations/002_multitenant.sql",
+          "line_start": 11,
+          "line_end": 20,
+          "commit_sha": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617"
+        }
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/app",
+      "message": "Orphan client screen 'screen:/app' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/admincontentmanager",
+      "message": "Orphan client screen 'screen:/components/admincontentmanager' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/apiratelimitssection",
+      "message": "Orphan client screen 'screen:/components/apiratelimitssection' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/apireferenceview",
+      "message": "Orphan client screen 'screen:/components/apireferenceview' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/apiversiondiffviewer",
+      "message": "Orphan client screen 'screen:/components/apiversiondiffviewer' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/authgate",
+      "message": "Orphan client screen 'screen:/components/authgate' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/blueprintcanvasviewport",
+      "message": "Orphan client screen 'screen:/components/blueprintcanvasviewport' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/bookmarkcontrols",
+      "message": "Orphan client screen 'screen:/components/bookmarkcontrols' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/dependencygraphview",
+      "message": "Orphan client screen 'screen:/components/dependencygraphview' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/deploymentsview",
+      "message": "Orphan client screen 'screen:/components/deploymentsview' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/diagramlayerbreadcrumbs",
+      "message": "Orphan client screen 'screen:/components/diagramlayerbreadcrumbs' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/diagrammarkdownbadgepanel",
+      "message": "Orphan client screen 'screen:/components/diagrammarkdownbadgepanel' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/diagramminimap",
+      "message": "Orphan client screen 'screen:/components/diagramminimap' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/diagramnodenotespanel",
+      "message": "Orphan client screen 'screen:/components/diagramnodenotespanel' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/diagramsview",
+      "message": "Orphan client screen 'screen:/components/diagramsview' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/diagramtimelineplayer",
+      "message": "Orphan client screen 'screen:/components/diagramtimelineplayer' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/docfeedbackmodal",
+      "message": "Orphan client screen 'screen:/components/docfeedbackmodal' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/documentationview",
+      "message": "Orphan client screen 'screen:/components/documentationview' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/githistoryview",
+      "message": "Orphan client screen 'screen:/components/githistoryview' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/graphapiviewer",
+      "message": "Orphan client screen 'screen:/components/graphapiviewer' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/jsonschematree",
+      "message": "Orphan client screen 'screen:/components/jsonschematree' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/keyboardshortcutsmodal",
+      "message": "Orphan client screen 'screen:/components/keyboardshortcutsmodal' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/languageframeworkguideview",
+      "message": "Orphan client screen 'screen:/components/languageframeworkguideview' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/localworkspaceview",
+      "message": "Orphan client screen 'screen:/components/localworkspaceview' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/mermaidrenderer",
+      "message": "Orphan client screen 'screen:/components/mermaidrenderer' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/openapispecviewer",
+      "message": "Orphan client screen 'screen:/components/openapispecviewer' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/overlays",
+      "message": "Orphan client screen 'screen:/components/overlays' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/pdfreaderpreviewpanel",
+      "message": "Orphan client screen 'screen:/components/pdfreaderpreviewpanel' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/preferencesmodal",
+      "message": "Orphan client screen 'screen:/components/preferencesmodal' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/publiclanding",
+      "message": "Orphan client screen 'screen:/components/publiclanding' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/releasesview",
+      "message": "Orphan client screen 'screen:/components/releasesview' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/searchcomponents",
+      "message": "Orphan client screen 'screen:/components/searchcomponents' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/teamadmin",
+      "message": "Orphan client screen 'screen:/components/teamadmin' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/components/visualchangelogpanel",
+      "message": "Orphan client screen 'screen:/components/visualchangelogpanel' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/data/generatedcontent",
+      "message": "Orphan client screen 'screen:/data/generatedcontent' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/data/portaldata",
+      "message": "Orphan client screen 'screen:/data/portaldata' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/main",
+      "message": "Orphan client screen 'screen:/main' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/server/authcore",
+      "message": "Orphan client screen 'screen:/server/authcore' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/server/contentpipeline",
+      "message": "Orphan client screen 'screen:/server/contentpipeline' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/server/contentpipeline.test",
+      "message": "Orphan client screen 'screen:/server/contentpipeline.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/server/contentrepo",
+      "message": "Orphan client screen 'screen:/server/contentrepo' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/server/contentrepo.test",
+      "message": "Orphan client screen 'screen:/server/contentrepo.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/server/db",
+      "message": "Orphan client screen 'screen:/server/db' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/server/obs",
+      "message": "Orphan client screen 'screen:/server/obs' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/types/docs",
+      "message": "Orphan client screen 'screen:/types/docs' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/apiratelimits",
+      "message": "Orphan client screen 'screen:/utils/apiratelimits' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/apiratelimits.test",
+      "message": "Orphan client screen 'screen:/utils/apiratelimits.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/apiresponseschemas",
+      "message": "Orphan client screen 'screen:/utils/apiresponseschemas' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/apiresponseschemas.test",
+      "message": "Orphan client screen 'screen:/utils/apiresponseschemas.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/apisnippetgenerator",
+      "message": "Orphan client screen 'screen:/utils/apisnippetgenerator' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/apisnippetgenerator.test",
+      "message": "Orphan client screen 'screen:/utils/apisnippetgenerator.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/apispecbuilders",
+      "message": "Orphan client screen 'screen:/utils/apispecbuilders' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/apispecbuilders.test",
+      "message": "Orphan client screen 'screen:/utils/apispecbuilders.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/apiversiondiff",
+      "message": "Orphan client screen 'screen:/utils/apiversiondiff' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/apiversiondiff.test",
+      "message": "Orphan client screen 'screen:/utils/apiversiondiff.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/bookmarkcollections",
+      "message": "Orphan client screen 'screen:/utils/bookmarkcollections' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/bookmarkcollections.test",
+      "message": "Orphan client screen 'screen:/utils/bookmarkcollections.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/desktoppreferences",
+      "message": "Orphan client screen 'screen:/utils/desktoppreferences' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/desktoppreferences.vitest",
+      "message": "Orphan client screen 'screen:/utils/desktoppreferences.vitest' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/diagramembedsnippet",
+      "message": "Orphan client screen 'screen:/utils/diagramembedsnippet' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/diagramembedsnippet.test",
+      "message": "Orphan client screen 'screen:/utils/diagramembedsnippet.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/diagramexport",
+      "message": "Orphan client screen 'screen:/utils/diagramexport' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/diagramexport.test",
+      "message": "Orphan client screen 'screen:/utils/diagramexport.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/diagramlayerbreadcrumbs",
+      "message": "Orphan client screen 'screen:/utils/diagramlayerbreadcrumbs' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/diagramlayerbreadcrumbs.test",
+      "message": "Orphan client screen 'screen:/utils/diagramlayerbreadcrumbs.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/diagramlibraryutils",
+      "message": "Orphan client screen 'screen:/utils/diagramlibraryutils' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/diagramlibraryutils.test",
+      "message": "Orphan client screen 'screen:/utils/diagramlibraryutils.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/diagramnodenotes",
+      "message": "Orphan client screen 'screen:/utils/diagramnodenotes' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/diagramnodenotes.test",
+      "message": "Orphan client screen 'screen:/utils/diagramnodenotes.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/diagramtimeline",
+      "message": "Orphan client screen 'screen:/utils/diagramtimeline' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/diagramtimeline.test",
+      "message": "Orphan client screen 'screen:/utils/diagramtimeline.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/diagramtooltips",
+      "message": "Orphan client screen 'screen:/utils/diagramtooltips' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/diagramtooltips.test",
+      "message": "Orphan client screen 'screen:/utils/diagramtooltips.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/diagramviewport",
+      "message": "Orphan client screen 'screen:/utils/diagramviewport' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/diagramviewport.test",
+      "message": "Orphan client screen 'screen:/utils/diagramviewport.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/docutils",
+      "message": "Orphan client screen 'screen:/utils/docutils' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/docutils.test",
+      "message": "Orphan client screen 'screen:/utils/docutils.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/keyboardshortcuts",
+      "message": "Orphan client screen 'screen:/utils/keyboardshortcuts' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/keyboardshortcuts.test",
+      "message": "Orphan client screen 'screen:/utils/keyboardshortcuts.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/pdfannotations",
+      "message": "Orphan client screen 'screen:/utils/pdfannotations' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/pdfannotations.test",
+      "message": "Orphan client screen 'screen:/utils/pdfannotations.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/searchindex",
+      "message": "Orphan client screen 'screen:/utils/searchindex' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/searchindex.test",
+      "message": "Orphan client screen 'screen:/utils/searchindex.test' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/stackguideutils",
+      "message": "Orphan client screen 'screen:/utils/stackguideutils' has no inbound navigation or outbound API calls (GL-06)."
+    },
+    {
+      "rule_id": "ARCH_005",
+      "severity": "WARN",
+      "node_id": "screen:/utils/stackguideutils.test",
+      "message": "Orphan client screen 'screen:/utils/stackguideutils.test' has no inbound navigation or outbound API calls (GL-06)."
+    }
+  ],
+  "view_layouts": {
+    "dataflow": {
+      "screen:/app": {
+        "x": 40,
+        "y": 40,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/admincontentmanager": {
+        "x": 320,
+        "y": 40,
+        "w": 216,
+        "h": 64,
+        "column": 1
+      },
+      "screen:/components/apiratelimitssection": {
+        "x": 40,
+        "y": 136,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/apireferenceview": {
+        "x": 40,
+        "y": 232,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/apiversiondiffviewer": {
+        "x": 40,
+        "y": 328,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/authgate": {
+        "x": 40,
+        "y": 424,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/blueprintcanvasviewport": {
+        "x": 40,
+        "y": 520,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/bookmarkcontrols": {
+        "x": 40,
+        "y": 616,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/dependencygraphview": {
+        "x": 40,
+        "y": 712,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/deploymentsview": {
+        "x": 40,
+        "y": 808,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/diagramlayerbreadcrumbs": {
+        "x": 40,
+        "y": 904,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/diagrammarkdownbadgepanel": {
+        "x": 40,
+        "y": 1000,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/diagramminimap": {
+        "x": 40,
+        "y": 1096,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/diagramnodenotespanel": {
+        "x": 40,
+        "y": 1192,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/diagramsview": {
+        "x": 40,
+        "y": 1288,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/diagramtimelineplayer": {
+        "x": 40,
+        "y": 1384,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/docfeedbackmodal": {
+        "x": 40,
+        "y": 1480,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/documentationview": {
+        "x": 40,
+        "y": 1576,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/githistoryview": {
+        "x": 40,
+        "y": 1672,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/graphapiviewer": {
+        "x": 40,
+        "y": 1768,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/jsonschematree": {
+        "x": 40,
+        "y": 1864,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/keyboardshortcutsmodal": {
+        "x": 40,
+        "y": 1960,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/languageframeworkguideview": {
+        "x": 40,
+        "y": 2056,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/localworkspaceview": {
+        "x": 40,
+        "y": 2152,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/mermaidrenderer": {
+        "x": 40,
+        "y": 2248,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/openapispecviewer": {
+        "x": 40,
+        "y": 2344,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/overlays": {
+        "x": 40,
+        "y": 2440,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/pdfreaderpreviewpanel": {
+        "x": 40,
+        "y": 2536,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/preferencesmodal": {
+        "x": 40,
+        "y": 2632,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/publiclanding": {
+        "x": 40,
+        "y": 2728,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/releasesview": {
+        "x": 40,
+        "y": 2824,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/searchcomponents": {
+        "x": 40,
+        "y": 2920,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/teamadmin": {
+        "x": 40,
+        "y": 3016,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/visualchangelogpanel": {
+        "x": 40,
+        "y": 3112,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/data/generatedcontent": {
+        "x": 40,
+        "y": 3208,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/data/portaldata": {
+        "x": 40,
+        "y": 3304,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/main": {
+        "x": 40,
+        "y": 3400,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/server/authcore": {
+        "x": 40,
+        "y": 3496,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/server/contentpipeline": {
+        "x": 40,
+        "y": 3592,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/server/contentpipeline.test": {
+        "x": 40,
+        "y": 3688,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/server/contentrepo": {
+        "x": 40,
+        "y": 3784,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/server/contentrepo.test": {
+        "x": 40,
+        "y": 3880,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/server/db": {
+        "x": 40,
+        "y": 3976,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/server/obs": {
+        "x": 40,
+        "y": 4072,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/types/docs": {
+        "x": 40,
+        "y": 4168,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/apiratelimits": {
+        "x": 40,
+        "y": 4264,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/apiratelimits.test": {
+        "x": 40,
+        "y": 4360,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/apiresponseschemas": {
+        "x": 40,
+        "y": 4456,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/apiresponseschemas.test": {
+        "x": 40,
+        "y": 4552,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/apisnippetgenerator": {
+        "x": 40,
+        "y": 4648,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/apisnippetgenerator.test": {
+        "x": 40,
+        "y": 4744,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/apispecbuilders": {
+        "x": 40,
+        "y": 4840,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/apispecbuilders.test": {
+        "x": 40,
+        "y": 4936,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/apiversiondiff": {
+        "x": 40,
+        "y": 5032,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/apiversiondiff.test": {
+        "x": 40,
+        "y": 5128,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/bookmarkcollections": {
+        "x": 40,
+        "y": 5224,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/bookmarkcollections.test": {
+        "x": 40,
+        "y": 5320,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/desktoppreferences": {
+        "x": 40,
+        "y": 5416,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/desktoppreferences.vitest": {
+        "x": 40,
+        "y": 5512,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramembedsnippet": {
+        "x": 40,
+        "y": 5608,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramembedsnippet.test": {
+        "x": 40,
+        "y": 5704,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramexport": {
+        "x": 40,
+        "y": 5800,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramexport.test": {
+        "x": 40,
+        "y": 5896,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramlayerbreadcrumbs": {
+        "x": 40,
+        "y": 5992,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramlayerbreadcrumbs.test": {
+        "x": 40,
+        "y": 6088,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramlibraryutils": {
+        "x": 40,
+        "y": 6184,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramlibraryutils.test": {
+        "x": 40,
+        "y": 6280,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramnodenotes": {
+        "x": 40,
+        "y": 6376,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramnodenotes.test": {
+        "x": 40,
+        "y": 6472,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramtimeline": {
+        "x": 40,
+        "y": 6568,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramtimeline.test": {
+        "x": 40,
+        "y": 6664,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramtooltips": {
+        "x": 40,
+        "y": 6760,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramtooltips.test": {
+        "x": 40,
+        "y": 6856,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramviewport": {
+        "x": 40,
+        "y": 6952,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramviewport.test": {
+        "x": 40,
+        "y": 7048,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/docutils": {
+        "x": 40,
+        "y": 7144,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/docutils.test": {
+        "x": 40,
+        "y": 7240,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/keyboardshortcuts": {
+        "x": 40,
+        "y": 7336,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/keyboardshortcuts.test": {
+        "x": 40,
+        "y": 7432,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/pdfannotations": {
+        "x": 40,
+        "y": 7528,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/pdfannotations.test": {
+        "x": 40,
+        "y": 7624,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/searchindex": {
+        "x": 40,
+        "y": 7720,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/searchindex.test": {
+        "x": 40,
+        "y": 7816,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/stackguideutils": {
+        "x": 40,
+        "y": 7912,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/stackguideutils.test": {
+        "x": 40,
+        "y": 8008,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "table:content_docs": {
+        "x": 600,
+        "y": 40,
+        "w": 216,
+        "h": 64,
+        "column": 2
+      },
+      "table:content_meta": {
+        "x": 600,
+        "y": 136,
+        "w": 216,
+        "h": 64,
+        "column": 2
+      },
+      "table:content_projects": {
+        "x": 600,
+        "y": 232,
+        "w": 216,
+        "h": 64,
+        "column": 2
+      },
+      "table:sessions": {
+        "x": 600,
+        "y": 328,
+        "w": 216,
+        "h": 64,
+        "column": 2
+      },
+      "table:tenants": {
+        "x": 600,
+        "y": 424,
+        "w": 216,
+        "h": 64,
+        "column": 2
+      },
+      "table:users": {
+        "x": 600,
+        "y": 520,
+        "w": 216,
+        "h": 64,
+        "column": 2
+      }
+    },
+    "erd": {
+      "table:content_docs": {
+        "x": 40,
+        "y": 40,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "table:content_meta": {
+        "x": 40,
+        "y": 136,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "table:content_projects": {
+        "x": 40,
+        "y": 232,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "table:sessions": {
+        "x": 40,
+        "y": 328,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "table:tenants": {
+        "x": 40,
+        "y": 424,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "table:users": {
+        "x": 40,
+        "y": 520,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      }
+    },
+    "runtime": {
+      "screen:/app": {
+        "x": 40,
+        "y": 40,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/admincontentmanager": {
+        "x": 40,
+        "y": 136,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/apiratelimitssection": {
+        "x": 40,
+        "y": 232,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/apireferenceview": {
+        "x": 40,
+        "y": 328,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/apiversiondiffviewer": {
+        "x": 40,
+        "y": 424,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/authgate": {
+        "x": 40,
+        "y": 520,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/blueprintcanvasviewport": {
+        "x": 40,
+        "y": 616,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/bookmarkcontrols": {
+        "x": 40,
+        "y": 712,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/dependencygraphview": {
+        "x": 40,
+        "y": 808,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/deploymentsview": {
+        "x": 40,
+        "y": 904,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/diagramlayerbreadcrumbs": {
+        "x": 40,
+        "y": 1000,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/diagrammarkdownbadgepanel": {
+        "x": 40,
+        "y": 1096,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/diagramminimap": {
+        "x": 40,
+        "y": 1192,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/diagramnodenotespanel": {
+        "x": 40,
+        "y": 1288,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/diagramsview": {
+        "x": 40,
+        "y": 1384,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/diagramtimelineplayer": {
+        "x": 40,
+        "y": 1480,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/docfeedbackmodal": {
+        "x": 40,
+        "y": 1576,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/documentationview": {
+        "x": 40,
+        "y": 1672,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/githistoryview": {
+        "x": 40,
+        "y": 1768,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/graphapiviewer": {
+        "x": 40,
+        "y": 1864,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/jsonschematree": {
+        "x": 40,
+        "y": 1960,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/keyboardshortcutsmodal": {
+        "x": 40,
+        "y": 2056,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/languageframeworkguideview": {
+        "x": 40,
+        "y": 2152,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/localworkspaceview": {
+        "x": 40,
+        "y": 2248,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/mermaidrenderer": {
+        "x": 40,
+        "y": 2344,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/openapispecviewer": {
+        "x": 40,
+        "y": 2440,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/overlays": {
+        "x": 40,
+        "y": 2536,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/pdfreaderpreviewpanel": {
+        "x": 40,
+        "y": 2632,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/preferencesmodal": {
+        "x": 40,
+        "y": 2728,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/publiclanding": {
+        "x": 40,
+        "y": 2824,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/releasesview": {
+        "x": 40,
+        "y": 2920,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/searchcomponents": {
+        "x": 40,
+        "y": 3016,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/teamadmin": {
+        "x": 40,
+        "y": 3112,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/components/visualchangelogpanel": {
+        "x": 40,
+        "y": 3208,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/data/generatedcontent": {
+        "x": 40,
+        "y": 3304,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/data/portaldata": {
+        "x": 40,
+        "y": 3400,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/main": {
+        "x": 40,
+        "y": 3496,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/server/authcore": {
+        "x": 40,
+        "y": 3592,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/server/contentpipeline": {
+        "x": 40,
+        "y": 3688,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/server/contentpipeline.test": {
+        "x": 40,
+        "y": 3784,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/server/contentrepo": {
+        "x": 40,
+        "y": 3880,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/server/contentrepo.test": {
+        "x": 40,
+        "y": 3976,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/server/db": {
+        "x": 40,
+        "y": 4072,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/server/obs": {
+        "x": 40,
+        "y": 4168,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/types/docs": {
+        "x": 40,
+        "y": 4264,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/apiratelimits": {
+        "x": 40,
+        "y": 4360,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/apiratelimits.test": {
+        "x": 40,
+        "y": 4456,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/apiresponseschemas": {
+        "x": 40,
+        "y": 4552,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/apiresponseschemas.test": {
+        "x": 40,
+        "y": 4648,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/apisnippetgenerator": {
+        "x": 40,
+        "y": 4744,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/apisnippetgenerator.test": {
+        "x": 40,
+        "y": 4840,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/apispecbuilders": {
+        "x": 40,
+        "y": 4936,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/apispecbuilders.test": {
+        "x": 40,
+        "y": 5032,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/apiversiondiff": {
+        "x": 40,
+        "y": 5128,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/apiversiondiff.test": {
+        "x": 40,
+        "y": 5224,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/bookmarkcollections": {
+        "x": 40,
+        "y": 5320,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/bookmarkcollections.test": {
+        "x": 40,
+        "y": 5416,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/desktoppreferences": {
+        "x": 40,
+        "y": 5512,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/desktoppreferences.vitest": {
+        "x": 40,
+        "y": 5608,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramembedsnippet": {
+        "x": 40,
+        "y": 5704,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramembedsnippet.test": {
+        "x": 40,
+        "y": 5800,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramexport": {
+        "x": 40,
+        "y": 5896,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramexport.test": {
+        "x": 40,
+        "y": 5992,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramlayerbreadcrumbs": {
+        "x": 40,
+        "y": 6088,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramlayerbreadcrumbs.test": {
+        "x": 40,
+        "y": 6184,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramlibraryutils": {
+        "x": 40,
+        "y": 6280,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramlibraryutils.test": {
+        "x": 40,
+        "y": 6376,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramnodenotes": {
+        "x": 40,
+        "y": 6472,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramnodenotes.test": {
+        "x": 40,
+        "y": 6568,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramtimeline": {
+        "x": 40,
+        "y": 6664,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramtimeline.test": {
+        "x": 40,
+        "y": 6760,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramtooltips": {
+        "x": 40,
+        "y": 6856,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramtooltips.test": {
+        "x": 40,
+        "y": 6952,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramviewport": {
+        "x": 40,
+        "y": 7048,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/diagramviewport.test": {
+        "x": 40,
+        "y": 7144,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/docutils": {
+        "x": 40,
+        "y": 7240,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/docutils.test": {
+        "x": 40,
+        "y": 7336,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/keyboardshortcuts": {
+        "x": 40,
+        "y": 7432,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/keyboardshortcuts.test": {
+        "x": 40,
+        "y": 7528,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/pdfannotations": {
+        "x": 40,
+        "y": 7624,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/pdfannotations.test": {
+        "x": 40,
+        "y": 7720,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/searchindex": {
+        "x": 40,
+        "y": 7816,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/searchindex.test": {
+        "x": 40,
+        "y": 7912,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/stackguideutils": {
+        "x": 40,
+        "y": 8008,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "screen:/utils/stackguideutils.test": {
+        "x": 40,
+        "y": 8104,
+        "w": 216,
+        "h": 64,
+        "column": 0
+      },
+      "table:content_docs": {
+        "x": 320,
+        "y": 40,
+        "w": 216,
+        "h": 64,
+        "column": 1
+      },
+      "table:content_meta": {
+        "x": 320,
+        "y": 136,
+        "w": 216,
+        "h": 64,
+        "column": 1
+      },
+      "table:content_projects": {
+        "x": 320,
+        "y": 232,
+        "w": 216,
+        "h": 64,
+        "column": 1
+      },
+      "table:sessions": {
+        "x": 320,
+        "y": 328,
+        "w": 216,
+        "h": 64,
+        "column": 1
+      },
+      "table:tenants": {
+        "x": 320,
+        "y": 424,
+        "w": 216,
+        "h": 64,
+        "column": 1
+      },
+      "table:users": {
+        "x": 320,
+        "y": 520,
+        "w": 216,
+        "h": 64,
+        "column": 1
+      }
+    }
+  }
+}

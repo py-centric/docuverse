@@ -1,0 +1,26 @@
+[package]
+name = "docuverse-desktop"
+version = "0.1.0"
+description = "Docuverse installable documentation portal (Tauri v2)"
+authors = ["PyCentric"]
+license = "Apache-2.0"
+edition = "2024"
+
+[lib]
+name = "docuverse_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1.0"
+wait-timeout = "0.2"
+walkdir = "2"

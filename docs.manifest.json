@@ -1,0 +1,49 @@
+{
+  "$schema": "https://pycentric.net/schemas/docs-manifest-v1.json",
+  "schemaVersion": "1.0",
+  "project": {
+    "id": "docuverse",
+    "name": "Docuverse",
+    "version": "1.0.0",
+    "layer": "L3",
+    "engagementTier": "internal",
+    "licensePosture": "osi-permissive",
+    "license": "Apache-2.0",
+    "sensitivity": "internal",
+    "description": "Multi-project documentation portal, local workspace, and architecture cockpit.",
+    "repository": "https://github.com/pycentric/docuverse"
+  },
+  "entrypoints": {
+    "overview": "content/projects/docuverse/overview.md",
+    "documentation": "content/projects",
+    "architecture": ".pc_sitemap/arch-ir.json",
+    "architectureReceipt": ".pc_sitemap/arch.arch-receipt.json"
+  },
+  "sources": [
+    {
+      "id": "project-markdown",
+      "kind": "markdown",
+      "path": "content/projects",
+      "glob": "**/*.md",
+      "sensitivity": "internal"
+    },
+    {
+      "id": "architecture-ir",
+      "kind": "pc-sitemap-arch-ir",
+      "path": ".pc_sitemap/arch-ir.json",
+      "sensitivity": "internal"
+    },
+    {
+      "id": "mermaid",
+      "kind": "mermaid",
+      "path": "content/projects",
+      "glob": "**/*.md",
+      "sensitivity": "internal"
+    }
+  ],
+  "links": {
+    "docuverse": "http://127.0.0.1:3102",
+    "ossRadar": "http://127.0.0.1:3103",
+    "pcSitemap": "http://127.0.0.1:43475"
+  }
+}
