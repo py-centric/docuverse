@@ -1,0 +1,11 @@
+# Sphinx inventory version 2
+# Project: TestProject
+# Version: 1.0.0
+# The remainder of this file is compressed using zlib.
+# For testing, we use uncompressed format.
+
+module testproject 1.0.0 mod/testproject.html TestProject - Module
+class testproject.MyClass 1.0.0 api/testproject.MyClass.html MyClass - Class
+function testproject.my_function 1.0.0 api/testproject.my_function.html my_function - Function
+method testproject.MyClass.my_method 1.0.0 api/testproject.MyClass.html#my_method my_method - Method
+attribute testproject.MyClass.attr 1.0.0 api/testproject.MyClass.html#attr attr - Attribute

@@ -1,0 +1,3 @@
+schemaVersion = "1.0"
+project = { id = "test-zensical", name = "Test Zensical Project", version = "v2.0.0", engine = "zensical", language = "TypeScript", repositoryUrl = "https://github.com/test/zensical", defaultBranch = "main", description = "A test Zensical project", maintainers = ["Test Maintainer"] }
+site = { baseUrl = "/docs", navigation = [ { title = "Getting Started", path = "getting-started.md" }, { title = "Guides", path = "guides/", children = [ { title = "Guide One", path = "guides/guide-one.md" }, { title = "Guide Two", path = "guides/guide-two.md" } ] }, { title = "API Reference", path = "api/reference.md" } ] }

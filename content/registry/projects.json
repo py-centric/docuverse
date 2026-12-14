@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-12T16:08:32.369Z",
+  "generatedAt": "2026-12-14T11:42:50.942Z",
   "projects": [
     {
       "project": {
@@ -15,10 +15,10 @@
         "description": "Dual-camera driving vlog recorder and local telemetry companion for Android and web.",
         "repository": "https://github.com/pycentric/apex-view"
       },
-      "root": "/home/v/Projects/L3_ventures/apex_view",
-      "manifestPath": "/home/v/Projects/L3_ventures/apex_view/docs.manifest.json",
-      "generatedAt": "2026-12-12T16:08:32.365Z",
-      "commit": "447a46d8454e19192b21f049e2220fda20baa2dc",
+      "root": "/home/v/Projects/foss/L3_apps/apex_view",
+      "manifestPath": "/home/v/Projects/foss/L3_apps/apex_view/docs.manifest.json",
+      "generatedAt": "2026-12-14T11:42:50.922Z",
+      "commit": "fb6503b947ddc9906004dab90729dc66075b1047",
       "entrypoints": {
         "overview": "README.md",
         "documentation": "docs",
@@ -132,7 +132,7 @@
         "files": [
           {
             "title": "Apex View Automated Code Review (opencode / flint-40b-free)",
-            "path": "/home/v/Projects/L3_ventures/apex_view/docs/REVIEW_REPORT.md",
+            "path": "/home/v/Projects/foss/L3_apps/apex_view/docs/REVIEW_REPORT.md",
             "sizeBytes": 2151
           }
         ],
@@ -154,10 +154,10 @@
         "description": "South African vehicle specification directory, VIN decoder, and ZAR TCO calculator.",
         "repository": "https://github.com/pycentric/autospec-sa"
       },
-      "root": "/home/v/Projects/L3_ventures/autospec_sa",
-      "manifestPath": "/home/v/Projects/L3_ventures/autospec_sa/docs.manifest.json",
-      "generatedAt": "2026-12-12T16:08:32.364Z",
-      "commit": "da85563c4bde1219823deec7da93870c0f25f202",
+      "root": "/home/v/Projects/foss/L3_apps/autospec_sa",
+      "manifestPath": "/home/v/Projects/foss/L3_apps/autospec_sa/docs.manifest.json",
+      "generatedAt": "2026-12-14T11:42:50.933Z",
+      "commit": "828be326069eaa5d16d0ff84f589a62729fcf4d8",
       "entrypoints": {
         "overview": "README.md",
         "documentation": "docs",
@@ -1311,12 +1311,12 @@
         "files": [
           {
             "title": "AutoSpec SA - Production Readiness and Afrihost Shared Hosting Audit",
-            "path": "/home/v/Projects/L3_ventures/autospec_sa/docs/production-readiness-afrihost-audit.md",
+            "path": "/home/v/Projects/foss/L3_apps/autospec_sa/docs/production-readiness-afrihost-audit.md",
             "sizeBytes": 25009
           },
           {
             "title": "Remediation Log - 2026-12-12",
-            "path": "/home/v/Projects/L3_ventures/autospec_sa/docs/remediation-log-2026-12-12.md",
+            "path": "/home/v/Projects/foss/L3_apps/autospec_sa/docs/remediation-log-2026-12-12.md",
             "sizeBytes": 12317
           }
         ],
@@ -1360,10 +1360,10 @@
         "description": "First-principles coding academy with AI feedback, systems labs, peer review, and offline PWA.",
         "repository": "https://github.com/pycentric/axiom-forge"
       },
-      "root": "/home/v/Projects/tmp/axiom-forge",
-      "manifestPath": "/home/v/Projects/tmp/axiom-forge/docs.manifest.json",
-      "generatedAt": "2026-12-12T16:08:32.350Z",
-      "commit": "d072b4c999eaa90b77bb2f5fe2d59139077cda74",
+      "root": "/home/v/Projects/proprietary/L3_ventures/axiom_forge",
+      "manifestPath": "/home/v/Projects/proprietary/L3_ventures/axiom_forge/docs.manifest.json",
+      "generatedAt": "2026-12-14T11:42:50.941Z",
+      "commit": "a1128e90004c948f69ea02719896aca15a28a3f2",
       "entrypoints": {
         "overview": "README.md",
         "documentation": "README.md",
@@ -1372,7 +1372,6 @@
       },
       "links": {
         "docuverse": "http://127.0.0.1:3102",
-        "ossRadar": "http://127.0.0.1:3103",
         "pcSitemap": "http://127.0.0.1:43475"
       },
       "sources": [
@@ -1997,7 +1996,7 @@
         "files": [
           {
             "title": "Security Policy",
-            "path": "/home/v/Projects/tmp/axiom-forge/SECURITY.md",
+            "path": "/home/v/Projects/proprietary/L3_ventures/axiom_forge/SECURITY.md",
             "sizeBytes": 853
           }
         ],
@@ -2019,10 +2018,10 @@
         "description": "Multi-project documentation portal, local workspace, and architecture cockpit.",
         "repository": "https://github.com/pycentric/docuverse"
       },
-      "root": "/home/v/Projects/tmp/docuverse",
-      "manifestPath": "/home/v/Projects/tmp/docuverse/docs.manifest.json",
-      "generatedAt": "2026-12-12T16:08:32.348Z",
-      "commit": "5b4d35769e410b9854b4ba3e7fb4283ad4e7c617",
+      "root": "/home/v/Projects/foss/L3_apps/docuverse",
+      "manifestPath": "/home/v/Projects/foss/L3_apps/docuverse/docs.manifest.json",
+      "generatedAt": "2026-12-14T11:42:50.920Z",
+      "commit": "b36fc45db2e12f389374d0c7722dbbdbb55bad84",
       "entrypoints": {
         "overview": "content/projects/docuverse/overview.md",
         "documentation": "content/projects",
@@ -2753,82 +2752,82 @@
         "files": [
           {
             "title": "Axiom Forge Architecture",
-            "path": "/home/v/Projects/tmp/docuverse/content/projects/axiom-forge/architecture.md",
+            "path": "/home/v/Projects/foss/L3_apps/docuverse/content/projects/axiom-forge/architecture.md",
             "sizeBytes": 2879
           },
           {
             "title": "Document Library and Docuverse Imports",
-            "path": "/home/v/Projects/tmp/docuverse/content/projects/axiom-forge/document-library.md",
+            "path": "/home/v/Projects/foss/L3_apps/docuverse/content/projects/axiom-forge/document-library.md",
             "sizeBytes": 2192
           },
           {
             "title": "Axiom Forge Overview",
-            "path": "/home/v/Projects/tmp/docuverse/content/projects/axiom-forge/overview.md",
+            "path": "/home/v/Projects/foss/L3_apps/docuverse/content/projects/axiom-forge/overview.md",
             "sizeBytes": 2075
           },
           {
             "title": "Axiom Forge Production Readiness",
-            "path": "/home/v/Projects/tmp/docuverse/content/projects/axiom-forge/production-readiness.md",
+            "path": "/home/v/Projects/foss/L3_apps/docuverse/content/projects/axiom-forge/production-readiness.md",
             "sizeBytes": 3839
           },
           {
             "title": "Axiom Forge",
-            "path": "/home/v/Projects/tmp/docuverse/content/projects/axiom-forge/project.md",
+            "path": "/home/v/Projects/foss/L3_apps/docuverse/content/projects/axiom-forge/project.md",
             "sizeBytes": 564
           },
           {
             "title": "Docuverse Architecture",
-            "path": "/home/v/Projects/tmp/docuverse/content/projects/docuverse/architecture.md",
+            "path": "/home/v/Projects/foss/L3_apps/docuverse/content/projects/docuverse/architecture.md",
             "sizeBytes": 2341
           },
           {
             "title": "Docuverse Deployment",
-            "path": "/home/v/Projects/tmp/docuverse/content/projects/docuverse/deployment.md",
+            "path": "/home/v/Projects/foss/L3_apps/docuverse/content/projects/docuverse/deployment.md",
             "sizeBytes": 2376
           },
           {
             "title": "Markdown Ingestion and Admin Uploads",
-            "path": "/home/v/Projects/tmp/docuverse/content/projects/docuverse/ingestion-and-admin.md",
+            "path": "/home/v/Projects/foss/L3_apps/docuverse/content/projects/docuverse/ingestion-and-admin.md",
             "sizeBytes": 2943
           },
           {
             "title": "Docuverse Overview",
-            "path": "/home/v/Projects/tmp/docuverse/content/projects/docuverse/overview.md",
+            "path": "/home/v/Projects/foss/L3_apps/docuverse/content/projects/docuverse/overview.md",
             "sizeBytes": 2127
           },
           {
             "title": "Docuverse Production Readiness",
-            "path": "/home/v/Projects/tmp/docuverse/content/projects/docuverse/production-readiness.md",
+            "path": "/home/v/Projects/foss/L3_apps/docuverse/content/projects/docuverse/production-readiness.md",
             "sizeBytes": 3714
           },
           {
             "title": "Docuverse",
-            "path": "/home/v/Projects/tmp/docuverse/content/projects/docuverse/project.md",
+            "path": "/home/v/Projects/foss/L3_apps/docuverse/content/projects/docuverse/project.md",
             "sizeBytes": 548
           },
           {
             "title": "OSS Radar Architecture",
-            "path": "/home/v/Projects/tmp/docuverse/content/projects/oss-radar/architecture.md",
+            "path": "/home/v/Projects/foss/L3_apps/docuverse/content/projects/oss-radar/architecture.md",
             "sizeBytes": 2682
           },
           {
             "title": "OSS Radar Overview",
-            "path": "/home/v/Projects/tmp/docuverse/content/projects/oss-radar/overview.md",
+            "path": "/home/v/Projects/foss/L3_apps/docuverse/content/projects/oss-radar/overview.md",
             "sizeBytes": 1978
           },
           {
             "title": "OSS Radar Production Readiness",
-            "path": "/home/v/Projects/tmp/docuverse/content/projects/oss-radar/production-readiness.md",
+            "path": "/home/v/Projects/foss/L3_apps/docuverse/content/projects/oss-radar/production-readiness.md",
             "sizeBytes": 3770
           },
           {
             "title": "OSS Radar",
-            "path": "/home/v/Projects/tmp/docuverse/content/projects/oss-radar/project.md",
+            "path": "/home/v/Projects/foss/L3_apps/docuverse/content/projects/oss-radar/project.md",
             "sizeBytes": 555
           },
           {
             "title": "Trending and Search",
-            "path": "/home/v/Projects/tmp/docuverse/content/projects/oss-radar/trending-and-search.md",
+            "path": "/home/v/Projects/foss/L3_apps/docuverse/content/projects/oss-radar/trending-and-search.md",
             "sizeBytes": 2591
           }
         ],
@@ -2850,10 +2849,10 @@
         "description": "Open-source repository discovery, license policy, SBOM, and adoption workflow.",
         "repository": "https://github.com/pycentric/oss-radar"
       },
-      "root": "/home/v/Projects/tmp/oss",
-      "manifestPath": "/home/v/Projects/tmp/oss/docs.manifest.json",
-      "generatedAt": "2026-12-12T16:08:32.352Z",
-      "commit": null,
+      "root": "/home/v/Projects/foss/L3_apps/oss_radar",
+      "manifestPath": "/home/v/Projects/foss/L3_apps/oss_radar/docs.manifest.json",
+      "generatedAt": "2026-12-14T11:42:50.934Z",
+      "commit": "1541a1dec3ee84d3c6331bf526426d7fbeadd994",
       "entrypoints": {
         "overview": "README.md",
         "documentation": "README.md",
@@ -3491,7 +3490,7 @@
         "files": [
           {
             "title": "Legal Notice",
-            "path": "/home/v/Projects/tmp/oss/LEGAL.md",
+            "path": "/home/v/Projects/foss/L3_apps/oss_radar/LEGAL.md",
             "sizeBytes": 1210
           }
         ],
@@ -3513,10 +3512,10 @@
         "description": "Architectural Decision Record constraint and trade-off matrix evaluator.",
         "repository": "https://github.com/pycentric/pc_adr_evaluator"
       },
-      "root": "/home/v/Projects/L0_foundations/pc_adr_evaluator",
-      "manifestPath": "/home/v/Projects/L0_foundations/pc_adr_evaluator/docs.manifest.json",
-      "generatedAt": "2026-12-12T16:08:32.366Z",
-      "commit": "d81b936408943f5344966e1b817fbba404d698f6",
+      "root": "/home/v/Projects/proprietary/L0_foundations/pc_adr_evaluator",
+      "manifestPath": "/home/v/Projects/proprietary/L0_foundations/pc_adr_evaluator/docs.manifest.json",
+      "generatedAt": "2026-12-14T11:42:50.935Z",
+      "commit": "4b19ba8a7a9278ea9813656d155b5489ff9430ba",
       "entrypoints": {
         "overview": "README.md",
         "documentation": "README.md",
@@ -3665,7 +3664,7 @@
         "files": [
           {
             "title": "pc_adr_evaluator",
-            "path": "/home/v/Projects/L0_foundations/pc_adr_evaluator/README.md",
+            "path": "/home/v/Projects/proprietary/L0_foundations/pc_adr_evaluator/README.md",
             "sizeBytes": 290
           }
         ],
@@ -3687,10 +3686,10 @@
         "description": "Sovereign portfolio, architecture, tech radar, governance, and GTM command center.",
         "repository": "https://github.com/pycentric/pc_atlas"
       },
-      "root": "/home/v/Projects/L0_foundations/pc_atlas",
-      "manifestPath": "/home/v/Projects/L0_foundations/pc_atlas/docs.manifest.json",
-      "generatedAt": "2026-12-12T16:08:32.367Z",
-      "commit": "bf0b20229b34038ce77a07da61ff8ac681f7e8ab",
+      "root": "/home/v/Projects/proprietary/L0_foundations/pc_atlas",
+      "manifestPath": "/home/v/Projects/proprietary/L0_foundations/pc_atlas/docs.manifest.json",
+      "generatedAt": "2026-12-14T11:42:50.937Z",
+      "commit": "44cb20c081921916189950a93c9de300a6aa66e3",
       "entrypoints": {
         "overview": "README.md",
         "documentation": "docs",
@@ -3859,7 +3858,7 @@
         "files": [
           {
             "title": "design.md - pc_atlas Enterprise UI/UX Contract",
-            "path": "/home/v/Projects/L0_foundations/pc_atlas/design.md",
+            "path": "/home/v/Projects/proprietary/L0_foundations/pc_atlas/design.md",
             "sizeBytes": 2848
           }
         ],
@@ -3881,10 +3880,10 @@
         "description": "Contract-governed multi-provider AI gateway with the Ollama MiMo ask engine, embeddings, security, and observability.",
         "repository": "https://github.com/pycentric/pycentric_ai_core"
       },
-      "root": "/home/v/Projects/L2_domain_engines/pycentric_ai_core",
-      "manifestPath": "/home/v/Projects/L2_domain_engines/pycentric_ai_core/docs.manifest.json",
-      "generatedAt": "2026-12-12T16:08:32.368Z",
-      "commit": "e461e91dd9a5ded470a7195176c0ed3565b8b543",
+      "root": "/home/v/Projects/proprietary/L2_domain_engines/pycentric_ai_core",
+      "manifestPath": "/home/v/Projects/proprietary/L2_domain_engines/pycentric_ai_core/docs.manifest.json",
+      "generatedAt": "2026-12-14T11:42:50.940Z",
+      "commit": "b60e900c2797314199f4ea790a990d476c4e3080",
       "entrypoints": {
         "overview": "README.md",
         "documentation": "README.md",
@@ -4618,7 +4617,7 @@
         "files": [
           {
             "title": "pycentric-ai-core",
-            "path": "/home/v/Projects/L2_domain_engines/pycentric_ai_core/README.md",
+            "path": "/home/v/Projects/proprietary/L2_domain_engines/pycentric_ai_core/README.md",
             "sizeBytes": 13970
           }
         ],

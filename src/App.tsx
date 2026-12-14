@@ -3,6 +3,7 @@ import {
   BookOpen,
   Bookmark,
   Boxes,
+  Building2,
   CircleHelp,
   Clock,
   Download,
@@ -57,6 +58,8 @@ import { LanguageFrameworkGuideView } from './components/LanguageFrameworkGuideV
 import { SearchModal, SearchWorkspace } from './components/SearchComponents';
 import { AdminContentManager } from './components/AdminContentManager';
 import { TeamAdmin } from './components/TeamAdmin';
+import { TenantAdmin } from './components/TenantAdmin';
+import { TenantSwitcher } from './components/TenantSwitcher';
 import { LocalWorkspaceView } from './components/LocalWorkspaceView';
 import { ProjectCockpitView } from './components/ProjectCockpitView';
 import { PreferencesModal } from './components/PreferencesModal';
@@ -162,6 +165,7 @@ const NAV_ITEMS: { id: WorkspaceView; label: string; icon: typeof BookOpen }[] =
   { id: 'search', label: 'Search Index', icon: Search },
   { id: 'admin', label: 'Admin', icon: ShieldCheck },
   { id: 'team', label: 'Team & Roles', icon: Users },
+  { id: 'tenant', label: 'Tenants', icon: Building2 },
 ];
 
 const LazyDiagramsView = lazy(() =>
@@ -173,7 +177,8 @@ export default function App() {
   const visibleNavItems = NAV_ITEMS.filter(
     (item) =>
       (item.id !== 'admin' || auth?.role !== 'viewer') &&
-      (item.id !== 'team' || auth?.role === 'owner' || auth?.role === 'admin')
+      (item.id !== 'team' || auth?.role === 'owner' || auth?.role === 'admin') &&
+      (item.id !== 'tenant' || auth?.isPlatformAdmin)
   );
   const [projects, setProjects] = useState<ProjectRepo[]>(GENERATED_PROJECTS);
   const [docPages, setDocPages] = useState<DocPage[]>(GENERATED_DOC_PAGES);
@@ -1136,6 +1141,9 @@ export default function App() {
               </span>
             </button>
 
+            {/* Tenant Switcher */}
+            <TenantSwitcher />
+
             {/* Keyboard Shortcuts Cheat Sheet Help Button (?) */}
             <button
               type="button"
@@ -1306,13 +1314,17 @@ export default function App() {
 
           {activeView === 'team' && <TeamAdmin />}
 
+          {activeView === 'tenant' && <TenantAdmin />}
+
           {activeView !== 'docs' &&
             activeView !== 'cockpit' &&
             activeView !== 'workspace' &&
             activeView !== 'diagrams' &&
             activeView !== 'stack' &&
             activeView !== 'search' &&
-            activeView !== 'admin' && (
+            activeView !== 'admin' &&
+            activeView !== 'team' &&
+            activeView !== 'tenant' && (
               <div className="rounded-[24px] glass-surface p-10 text-center">
                 <p className="text-sm font-semibold text-slate-900 dark:text-slate-100">
                   This workspace is not available for ingested content yet.

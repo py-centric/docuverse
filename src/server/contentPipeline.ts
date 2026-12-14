@@ -1,6 +1,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import matter from 'gray-matter';
+import {
+  detectEngine,
+  ingestExternalDocs,
+  type IngestionResult,
+} from './ingestion';
 import type {
   DiagramItem,
   DocPage,
@@ -278,6 +283,93 @@ function listMarkdownFiles(dir: string): string[] {
   return files;
 }
 
+interface ExternalProjectConfig {
+  id: string;
+  name?: string;
+  root: string;
+  engine?: 'sphinx' | 'zensical' | 'cargo' | 'openapi';
+}
+
+const EXTERNAL_PROJECTS: ExternalProjectConfig[] = [
+  // Example external projects - configure via environment or config file
+  // { id: 'numpy', root: '/path/to/numpy/docs/build/html', engine: 'sphinx' },
+  // { id: 'tokio', root: '/path/to/tokio', engine: 'cargo' },
+  // { id: 'stripe-api', root: '/path/to/stripe-openapi', engine: 'openapi' },
+];
+
+async function loadExternalContent(root = CONTENT_DIR): Promise<{
+  projects: ProjectRepo[];
+  docs: DocPage[];
+  diagrams: DiagramItem[];
+  latestDate: string;
+}> {
+  const projects: ProjectRepo[] = [];
+  const docs: DocPage[] = [];
+  const diagrams: DiagramItem[] = [];
+  let latestDate = '1970-01-01';
+
+  for (const extProject of EXTERNAL_PROJECTS) {
+    const projectRoot = path.isAbsolute(extProject.root)
+      ? extProject.root
+      : path.resolve(root, 'external', extProject.root);
+    if (!fs.existsSync(projectRoot)) continue;
+
+    try {
+      const result: IngestionResult = await ingestExternalDocs(
+        projectRoot,
+        extProject.id,
+        extProject.engine
+      );
+
+      if (result.project && Object.keys(result.project).length > 0) {
+        const projectVersion = (result.project as Partial<ProjectRepo>).latestVersion || 'v1.0.0';
+        const project: ProjectRepo = {
+          id: extProject.id,
+          name: (result.project.name as string) || extProject.name || extProject.id,
+          slug: (result.project.slug as string) || `${extProject.engine || 'external'}/${extProject.id}`,
+          engine: (result.project.engine as ProjectRepo['engine']) || extProject.engine || 'zensical',
+          language: (result.project.language as string) || 'Unknown',
+          repositoryUrl: (result.project.repositoryUrl as string) || '',
+          defaultBranch: (result.project.defaultBranch as string) || 'main',
+          description: (result.project.description as string) || `External ${extProject.engine || 'documentation'} for ${extProject.id}`,
+          maintainers: (result.project.maintainers as string[]) || ['External Import'],
+          versions: (result.project.versions as ProjectVersion[]) || [{
+            version: projectVersion,
+            releasedAt: new Date().toISOString().slice(0, 10),
+            status: 'latest',
+            commitSha: 'import',
+            docCoverage: 100,
+            breakingChanges: 0,
+          }],
+          latestVersion: projectVersion,
+          modulesTracked: (result.project.modulesTracked as number) || result.docs.length,
+          lastSyncedAt: (result.project.lastSyncedAt as string) || `${new Date().toISOString().slice(0, 10)} 00:00 UTC`,
+        };
+        projects.push(project);
+
+        for (const doc of result.docs as DocPage[]) {
+          docs.push(doc);
+          const docUpdated = Object.values(doc.snapshots)[0]?.updatedAt;
+          if (docUpdated) latestDate = [latestDate, docUpdated].sort().at(-1) ?? latestDate;
+        }
+
+        for (const diagram of result.diagrams as DiagramItem[]) {
+          diagrams.push(diagram);
+          if (diagram.updatedAt) latestDate = [latestDate, diagram.updatedAt].sort().at(-1) ?? latestDate;
+        }
+
+        if (result.warnings.length > 0) {
+          console.warn(`[${extProject.id}] Warnings:`, result.warnings.join('; '));
+        }
+      }
+    } catch (err) {
+      console.error(`Failed to ingest external project ${extProject.id}:`, err);
+    }
+  }
+
+  return { projects, docs, diagrams, latestDate };
+}
+
 export function loadContent(root = CONTENT_DIR): ContentBundle {
   const projectsRoot = path.join(root, 'projects');
   const projectDirs = fs.existsSync(projectsRoot)
@@ -418,11 +510,31 @@ export function loadContent(root = CONTENT_DIR): ContentBundle {
   }
 
   projects.sort((a, b) => a.name.localeCompare(b.name));
+
+  // Load external documentation (async, but we run it synchronously via top-level await in ingest script)
+  // For now, skip external content in sync loadContent; use loadContentWithExternal instead
   return {
     projects,
     docs,
     diagrams: diagrams.sort((a, b) => a.title.localeCompare(b.title)),
     generatedAt: `${latestDate}T00:00:00.000Z`,
+  };
+}
+
+export async function loadContentWithExternal(root = CONTENT_DIR): Promise<ContentBundle> {
+  const baseBundle = loadContent(root);
+  const external = await loadExternalContent(root);
+  const allProjects = [...baseBundle.projects, ...external.projects];
+  const allDocs = [...baseBundle.docs, ...external.docs];
+  const allDiagrams = [...baseBundle.diagrams, ...external.diagrams];
+  const finalDate = [baseBundle.generatedAt.slice(0, 10), external.latestDate].sort().at(-1) ?? '1970-01-01';
+
+  allProjects.sort((a, b) => a.name.localeCompare(b.name));
+  return {
+    projects: allProjects,
+    docs: allDocs,
+    diagrams: allDiagrams.sort((a, b) => a.title.localeCompare(b.title)),
+    generatedAt: `${finalDate}T00:00:00.000Z`,
   };
 }
 

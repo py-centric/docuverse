@@ -287,4 +287,89 @@ export function registerAuthRoutes(
     await pool.query('DELETE FROM sessions WHERE user_id = $1', [req.params.id]);
     res.json({ ok: true });
   });
+
+  // Tenant management endpoints (platform admin only)
+  app.get('/api/admin/tenants', requireAuth(pool), requireRole('owner'), async (req: AuthedRequest, res: Response) => {
+    if (!req.auth?.isPlatformAdmin) {
+      res.status(403).json({ error: 'Platform admin required.' });
+      return;
+    }
+    const result = await pool.query('SELECT id, name, slug, created_at FROM tenants ORDER BY created_at');
+    res.json({ tenants: result.rows });
+  });
+
+  app.post('/api/admin/tenants', requireAuth(pool), requireRole('owner'), async (req: AuthedRequest, res: Response) => {
+    if (!req.auth?.isPlatformAdmin) {
+      res.status(403).json({ error: 'Platform admin required.' });
+      return;
+    }
+    const name = typeof req.body?.name === 'string' ? req.body.name.trim() : '';
+    const slug = typeof req.body?.slug === 'string' ? req.body.slug.trim().toLowerCase() : '';
+    if (!name || !slug || !/^[a-z0-9-]+$/.test(slug)) {
+      res.status(400).json({ error: 'Name and slug (alphanumeric, hyphens only) are required.' });
+      return;
+    }
+    try {
+      const id = newId('tn');
+      await pool.query('INSERT INTO tenants (id, name, slug) VALUES ($1,$2,$3)', [id, name, slug]);
+      res.status(201).json({ ok: true, id, name, slug });
+    } catch {
+      res.status(409).json({ error: 'Tenant with that slug already exists.' });
+    }
+  });
+
+  // Tenant switching for authenticated users (returns new session for target tenant)
+  app.post('/api/auth/switch-tenant', requireAuth(pool), async (req: AuthedRequest, res: Response) => {
+    const targetTenantId = typeof req.body?.tenantId === 'string' ? req.body.tenantId.trim() : '';
+    if (!targetTenantId) {
+      res.status(400).json({ error: 'tenantId is required.' });
+      return;
+    }
+    // Verify user belongs to target tenant or is platform admin
+    const userResult = await pool.query(
+      'SELECT id, role, is_platform_admin FROM users WHERE id = $1',
+      [req.auth?.userId]
+    );
+    if (userResult.rowCount === 0) {
+      res.status(404).json({ error: 'User not found.' });
+      return;
+    }
+    const user = userResult.rows[0];
+    if (!user.is_platform_admin && userResult.rows[0].tenant_id !== targetTenantId) {
+      // Check if user has access to target tenant (future: multi-tenant user support)
+      res.status(403).json({ error: 'Access denied to target tenant.' });
+      return;
+    }
+    // Create new session for target tenant (platform admin) or verify access
+    const tenantResult = await pool.query('SELECT id, slug, name FROM tenants WHERE id = $1', [targetTenantId]);
+    if (tenantResult.rowCount === 0) {
+      res.status(404).json({ error: 'Tenant not found.' });
+      return;
+    }
+    const tenant = tenantResult.rows[0];
+    // For platform admin, we can switch; for regular users, they stay in their tenant
+    if (user.is_platform_admin) {
+      // Update session to new tenant by creating new session with updated user context
+      await pool.query('DELETE FROM sessions WHERE user_id = $1', [req.auth?.userId]);
+      const token = await createSession(pool, req.auth!.userId);
+      setCookie(res, token, true);
+      // Return updated auth context
+      const auth = await readSession(pool, token);
+      res.json({ ok: true, user: auth });
+    } else {
+      res.json({ ok: true, user: req.auth });
+    }
+  });
+
+  // Get available tenants for current user (platform admin sees all)
+  app.get('/api/auth/tenants', requireAuth(pool), async (req: AuthedRequest, res: Response) => {
+    if (req.auth?.isPlatformAdmin) {
+      const result = await pool.query('SELECT id, name, slug FROM tenants ORDER BY name');
+      res.json({ tenants: result.rows });
+    } else {
+      // Regular users only see their own tenant
+      const result = await pool.query('SELECT id, name, slug FROM tenants WHERE id = $1', [req.auth?.tenantId]);
+      res.json({ tenants: result.rows });
+    }
+  });
 }

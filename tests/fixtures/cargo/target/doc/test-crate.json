@@ -1,0 +1,143 @@
+{
+  "crate": "test_crate",
+  "version": "1.0.0",
+  "items": [
+    {
+      "id": "test_crate",
+      "crate": "test_crate",
+      "name": "test_crate",
+      "kind": "module",
+      "path": "test_crate",
+      "docs": "Test crate for demonstration purposes.",
+      "items": [
+        {
+          "id": "test_crate::RingBuffer",
+          "crate": "test_crate",
+          "name": "RingBuffer",
+          "kind": "struct",
+          "path": "test_crate::RingBuffer",
+          "signature": "struct RingBuffer<T> { /* fields omitted */ }",
+          "docs": "A ring buffer implementation with fixed capacity.\n\nProvides O(1) push and pop operations.",
+          "stability": "stable",
+          "items": [
+            {
+              "id": "test_crate::RingBuffer::new",
+              "crate": "test_crate",
+              "name": "new",
+              "kind": "fn",
+              "path": "test_crate::RingBuffer::new",
+              "signature": "fn new(capacity: usize) -> Self",
+              "docs": "Creates a new RingBuffer with the given capacity.",
+              "stability": "stable"
+            },
+            {
+              "id": "test_crate::RingBuffer::push",
+              "crate": "test_crate",
+              "name": "push",
+              "kind": "fn",
+              "path": "test_crate::RingBuffer::push",
+              "signature": "fn push(&mut self, item: T) -> Result<(), T>",
+              "docs": "Pushes an item into the buffer. Returns Err(item) if full.",
+              "stability": "stable"
+            },
+            {
+              "id": "test_crate::RingBuffer::pop",
+              "crate": "test_crate",
+              "name": "pop",
+              "kind": "fn",
+              "path": "test_crate::RingBuffer::pop",
+              "signature": "fn pop(&mut self) -> Option<T>",
+              "docs": "Pops an item from the buffer. Returns None if empty.",
+              "stability": "stable"
+            }
+          ]
+        },
+        {
+          "id": "test_crate::TelemetryClient",
+          "crate": "test_crate",
+          "name": "TelemetryClient",
+          "kind": "struct",
+          "path": "test_crate::TelemetryClient",
+          "signature": "struct TelemetryClient { /* fields omitted */ }",
+          "docs": "Client for sending telemetry data.",
+          "stability": "stable",
+          "items": [
+            {
+              "id": "test_crate::TelemetryClient::send",
+              "crate": "test_crate",
+              "name": "send",
+              "kind": "fn",
+              "path": "test_crate::TelemetryClient::send",
+              "signature": "async fn send(&self, event: TelemetryEvent) -> Result<(), TelemetryError>",
+              "docs": "Sends a telemetry event asynchronously.",
+              "stability": "stable"
+            }
+          ]
+        },
+        {
+          "id": "test_crate::TelemetryEvent",
+          "crate": "test_crate",
+          "name": "TelemetryEvent",
+          "kind": "enum",
+          "path": "test_crate::TelemetryEvent",
+          "signature": "enum TelemetryEvent { Metric(MetricData), Log(LogEntry), Trace(TraceSpan) }",
+          "docs": "Telemetry event types.",
+          "stability": "stable",
+          "items": [
+            {
+              "id": "test_crate::TelemetryEvent::Metric",
+              "crate": "test_crate",
+              "name": "Metric",
+              "kind": "enum",
+              "path": "test_crate::TelemetryEvent::Metric",
+              "signature": "Metric(MetricData)",
+              "docs": "A metric data point.",
+              "stability": "stable"
+            },
+            {
+              "id": "test_crate::TelemetryEvent::Log",
+              "crate": "test_crate",
+              "name": "Log",
+              "kind": "enum",
+              "path": "test_crate::TelemetryEvent::Log",
+              "signature": "Log(LogEntry)",
+              "docs": "A log entry.",
+              "stability": "stable"
+            },
+            {
+              "id": "test_crate::TelemetryEvent::Trace",
+              "crate": "test_crate",
+              "name": "Trace",
+              "kind": "enum",
+              "path": "test_crate::TelemetryEvent::Trace",
+              "signature": "Trace(TraceSpan)",
+              "docs": "A trace span.",
+              "stability": "stable"
+            }
+          ]
+        },
+        {
+          "id": "test_crate::internal::PrivateStruct",
+          "crate": "test_crate",
+          "name": "PrivateStruct",
+          "kind": "struct",
+          "path": "test_crate::internal::PrivateStruct",
+          "signature": "struct PrivateStruct",
+          "docs": "Internal private struct - should be filtered out.",
+          "stability": "stable"
+        },
+        {
+          "id": "test_crate::experimental::ExperimentalFeature",
+          "crate": "test_crate",
+          "name": "ExperimentalFeature",
+          "kind": "fn",
+          "path": "test_crate::experimental::ExperimentalFeature",
+          "signature": "fn ExperimentalFeature() -> Result<(), Error>",
+          "docs": "Experimental feature, gated behind feature flag.",
+          "stability": "feature-gated",
+          "feature": "experimental"
+        }
+      ]
+    }
+  ]
+}

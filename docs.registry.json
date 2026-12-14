@@ -1,12 +1,12 @@
 {
   "manifests": [
     "./docs.manifest.json",
-    "../axiom-forge/docs.manifest.json",
-    "../oss/docs.manifest.json",
-    "../../L3_ventures/autospec_sa/docs.manifest.json",
-    "../../L3_ventures/apex_view/docs.manifest.json",
-    "../../L0_foundations/pc_adr_evaluator/docs.manifest.json",
-    "../../L0_foundations/pc_atlas/docs.manifest.json",
-    "../../L2_domain_engines/pycentric_ai_core/docs.manifest.json"
+    "../apex_view/docs.manifest.json",
+    "../autospec_sa/docs.manifest.json",
+    "../oss_radar/docs.manifest.json",
+    "../../../proprietary/L0_foundations/pc_adr_evaluator/docs.manifest.json",
+    "../../../proprietary/L0_foundations/pc_atlas/docs.manifest.json",
+    "../../../proprietary/L2_domain_engines/pycentric_ai_core/docs.manifest.json",
+    "../../../proprietary/L3_ventures/axiom_forge/docs.manifest.json"
   ]
 }

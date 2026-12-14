@@ -401,6 +401,217 @@ code, pre, .font-mono {
   }
 }
 
+/* 390px Mobile Responsive Pass - Fix horizontal overflow and touch targets */
+@media (max-width: 390px) {
+  html, body {
+    overflow-x: hidden;
+    max-width: 100vw;
+  }
+
+  /* Ensure all interactive elements meet 44px minimum touch target */
+  button, a, [role="button"], input, select, textarea {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  /* Fix topbar for mobile */
+  header.glass-topbar {
+    padding: 0 0.75rem;
+    gap: 0.5rem;
+  }
+
+  header.glass-topbar > div:last-child {
+    gap: 0.375rem;
+  }
+
+  header.glass-topbar button {
+    padding: 0.5rem 0.75rem;
+  }
+
+  header.glass-topbar kbd {
+    display: none;
+  }
+
+  header.glass-topbar span.hidden {
+    display: none !important;
+  }
+
+  /* Fix sidebar/drawer */
+  aside.glass-rail,
+  aside.glass-modal {
+    width: 100vw;
+    max-width: 100vw;
+    border-radius: 0 0 1.5rem 1.5rem;
+  }
+
+  .fixed.inset-0 > aside {
+    width: 100vw;
+    max-width: 100vw;
+    border-radius: 0 0 1.5rem 1.5rem;
+  }
+
+  /* Fix main content area */
+  main {
+    padding: 1rem 0.75rem !important;
+    max-width: 100vw !important;
+    overflow-x: hidden;
+  }
+
+  /* Fix documentation view */
+  .doc-prose {
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+
+  [data-testid="doc-article"] {
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+
+  /* Fix tables for horizontal scroll */
+  .doc-markdown table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Fix code blocks */
+  pre {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    max-width: 100%;
+    padding: 0.75rem !important;
+  }
+
+  pre code {
+    white-space: pre;
+    word-break: normal;
+  }
+
+  /* Fix modals */
+  .glass-modal {
+    margin: 0.5rem;
+    max-width: calc(100vw - 1rem);
+    max-height: calc(100vh - 1rem);
+    border-radius: 1rem;
+  }
+
+  /* Fix search modal */
+  [role="dialog"] {
+    max-width: calc(100vw - 1rem) !important;
+    margin: 0.5rem !important;
+  }
+
+  /* Fix navigation items */
+  nav button {
+    padding: 0.75rem 1rem !important;
+    min-height: 44px;
+  }
+
+  /* Fix repository list items */
+  [data-testid^="sidebar-repo-"] {
+    padding: 0.75rem 1rem !important;
+    min-height: 44px;
+  }
+
+  /* Fix document list items */
+  [data-testid^="sidebar-bookmark-"] {
+    padding: 0.75rem 1rem !important;
+    min-height: 44px;
+  }
+
+  /* Fix recently viewed items */
+  [data-testid="recently-viewed-sidebar"] button {
+    padding: 0.75rem 1rem !important;
+    min-height: 44px;
+  }
+
+  /* Fix admin content manager */
+  .rounded-2xl.glass-surface {
+    padding: 1rem !important;
+  }
+
+  /* Fix file input */
+  input[type="file"] {
+    min-height: 44px;
+  }
+
+  /* Fix select elements */
+  select {
+    min-height: 44px;
+    padding: 0.75rem 1rem !important;
+  }
+
+  /* Fix textarea */
+  textarea {
+    min-height: 120px;
+    padding: 0.75rem !important;
+  }
+
+  /* Fix pagination and controls */
+  [data-testid="doc-controls-strip"] {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0.5rem !important;
+  }
+
+  [data-testid="doc-controls-strip"] button,
+  [data-testid="doc-controls-strip"] select {
+    min-height: 44px;
+    padding: 0.5rem 0.75rem !important;
+  }
+
+  /* Fix diagram viewport */
+  .mermaid-container {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Fix footer actions */
+  [data-testid="doc-footer-actions"] {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  [data-testid="doc-footer-actions"] button {
+    min-height: 44px;
+    padding: 0.5rem 1rem !important;
+  }
+
+  /* Fix breadcrumb */
+  .hidden.sm\\:inline {
+    display: none !important;
+  }
+
+  /* Ensure no element exceeds viewport width */
+  * {
+    max-width: 100vw;
+    box-sizing: border-box;
+  }
+
+  img, video, svg, canvas {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+/* 390px-768px Tablet adjustments */
+@media (min-width: 391px) and (max-width: 768px) {
+  button, a, [role="button"], input, select, textarea {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  header.glass-topbar {
+    padding: 0 1rem;
+  }
+
+  main {
+    padding: 1.5rem 1rem !important;
+  }
+}
+
 /* Printer-friendly documentation stylesheet */
 @media print {
   @page {

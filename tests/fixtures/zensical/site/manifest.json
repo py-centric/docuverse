@@ -1,0 +1,10 @@
+{
+  "navigation": [
+    { "title": "Getting Started", "path": "getting-started.md" },
+    { "title": "Guides", "path": "guides/", "children": [
+      { "title": "Guide One", "path": "guides/guide-one.md" },
+      { "title": "Guide Two", "path": "guides/guide-two.md" }
+    ]},
+    { "title": "API Reference", "path": "api/reference.md" }
+  ]
+}
