@@ -596,7 +596,6 @@ export function DocumentationView({
             darkMode={darkMode}
             accent={accent}
             title={section.mermaidTitle}
-            compact
             docPages={allDocs}
             projects={projects}
             onNodeClick={handleInlineDiagramNodeClick}
@@ -611,7 +610,7 @@ export function DocumentationView({
     layout === 'standard'
       ? 'grid grid-cols-1 xl:grid-cols-[minmax(0,1fr)_280px] gap-6 items-start'
       : layout === 'split'
-      ? 'grid grid-cols-1 xl:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] gap-6 items-start'
+      ? 'w-full grid grid-cols-1 xl:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] gap-6 items-stretch'
       : 'w-full max-w-[94%] mx-auto';
 
   return (
@@ -1429,7 +1428,7 @@ export function DocumentationView({
         {layout === 'split' && (
           <aside
             aria-label="Split layout code and interactive diagrams"
-            className="xl:sticky xl:top-24 space-y-6 rounded-[28px] glass-surface p-6"
+            className="xl:sticky xl:top-20 xl:h-[calc(100dvh-6rem)] xl:min-h-[calc(100dvh-6rem)] xl:overflow-y-auto flex flex-col gap-5 rounded-[28px] glass-surface p-6"
           >
             <div>
               <h3 className="text-xs font-semibold text-slate-900 dark:text-slate-100">
@@ -1441,22 +1440,22 @@ export function DocumentationView({
             </div>
 
             {splitArtifacts.length > 0 ? (
-              <div className="space-y-5">
+              <div className="flex-1 flex flex-col gap-5">
                 {splitArtifacts.map((item) => (
-                  <div key={item.key}>
+                  <div key={item.key} className="flex-1 flex flex-col min-h-[360px]">
                     <p className="text-[11px] font-mono text-slate-500 dark:text-slate-400 mb-1.5">
                       {item.heading}
                     </p>
-                    {item.element}
+                    <div className="flex-1 flex flex-col">{item.element}</div>
                   </div>
                 ))}
               </div>
             ) : (
-              <div className="rounded-[20px] glass-inset overflow-hidden">
+              <div className="flex-1 flex flex-col rounded-[20px] glass-inset overflow-hidden">
                 <div className="px-4 py-2 border-b border-slate-200/60 dark:border-white/10 text-xs font-mono text-slate-500 dark:text-slate-400">
                   {activeDoc.path}
                 </div>
-                <pre className="p-4 text-xs font-mono overflow-x-auto text-slate-800 dark:text-slate-200">
+                <pre className="flex-1 p-4 text-xs font-mono overflow-x-auto overflow-y-auto text-slate-800 dark:text-slate-200">
                   <code>{snapshot.rawSource}</code>
                 </pre>
               </div>
