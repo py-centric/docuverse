@@ -1,0 +1,9 @@
+# Docuverse Customer Journey Regression Script
+# Validate: webcrawler run crawler/journey_docuverse.wc --dry-run
+
+goto "http://127.0.0.1:8103/"
+wait for_selector "header", 10000
+verify "[data-testid='dark-mode-toggle']" exists
+click "[data-testid='topbar-bookmarks-btn']"
+extract "h1" as doc_heading
+print "Docuverse journey check completed"

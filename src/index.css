@@ -2,6 +2,7 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
+  color-scheme: light;
   --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-body: 'Public Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
@@ -40,6 +41,7 @@
 }
 
 .dark {
+  color-scheme: dark;
   --accent: #7aa7ff;
   --accent-hover: #9bc0ff;
   --accent-soft: rgba(122, 167, 255, 0.18);

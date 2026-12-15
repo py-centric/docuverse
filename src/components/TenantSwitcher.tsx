@@ -19,6 +19,7 @@ export function TenantSwitcher() {
     setLoading(true);
     try {
       const response = await fetch('/api/auth/tenants');
+      if (!(response.headers.get('content-type') || '').includes('application/json')) return;
       const payload = (await response.json()) as { tenants?: Tenant[] };
       if (response.ok && payload.tenants) {
         setTenants(payload.tenants);

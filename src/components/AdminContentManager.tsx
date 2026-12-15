@@ -39,6 +39,13 @@ export function AdminContentManager({ onChanged }: AdminContentManagerProps) {
     setError(null);
     try {
       const response = await fetch('/api/content');
+      const contentType = response.headers.get('content-type') || '';
+      if (!contentType.includes('application/json')) {
+        setProjects([]);
+        setDocs([]);
+        setError('Admin content sync requires the Docuverse API server (unavailable in static preview).');
+        return;
+      }
       const payload = (await response.json()) as {
         projects?: ProjectRepo[];
         docs?: AdminDocSummary[];

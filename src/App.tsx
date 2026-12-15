@@ -309,6 +309,9 @@ export default function App() {
   useEffect(() => {
     const root = document.documentElement;
     root.classList.toggle('dark', themePrefs.mode === 'dark');
+    document
+      .querySelector('meta[name="color-scheme"]')
+      ?.setAttribute('content', themePrefs.mode === 'dark' ? 'dark' : 'light');
     root.setAttribute('data-accent', themePrefs.accent);
     root.style.setProperty(
       '--doc-font-size',
@@ -1113,8 +1116,8 @@ export default function App() {
       {/* Main Column */}
       <div className="flex-1 min-w-0 flex flex-col">
         {/* Floating Liquid Glass App Bar */}
-        <header className="sticky top-3 z-30 mx-2.5 sm:mx-6 mt-3 h-14 px-2.5 sm:px-5 rounded-full glass-topbar flex items-center justify-between gap-2 sm:gap-4">
-          <div className="flex items-center gap-1.5 sm:gap-3 min-w-0">
+        <header className="sticky top-3 z-30 mx-2 sm:mx-5 mt-3 min-h-14 py-1 sm:py-0 px-2 sm:px-4 rounded-full glass-topbar flex items-center justify-between gap-1.5 sm:gap-3 max-w-[calc(100vw-1rem)] sm:max-w-none">
+          <div className="flex items-center gap-1 sm:gap-2.5 min-w-0 shrink">
             <button
               type="button"
               onClick={() => setMobileNavOpen(true)}
@@ -1123,7 +1126,7 @@ export default function App() {
             >
               <Menu className="w-5 h-5" />
             </button>
-            <span className="sm:hidden text-xs font-extrabold font-display tracking-tight text-slate-900 dark:text-slate-100 whitespace-nowrap">
+            <span className="sm:hidden text-xs font-extrabold font-display tracking-tight text-slate-900 dark:text-slate-100 truncate">
               DocAtlas
             </span>
             <span className="hidden sm:inline text-xs font-medium text-slate-600 dark:text-slate-300 truncate">
@@ -1131,16 +1134,17 @@ export default function App() {
             </span>
           </div>
 
-          <div className="flex items-center gap-1 sm:gap-2 shrink-0">
+          <div className="flex items-center gap-1 sm:gap-1.5 min-w-0 shrink-0 overflow-x-auto no-scrollbar">
             <button
               type="button"
               aria-label="Search repositories"
               onClick={() => setSearchModalOpen(true)}
-              className="inline-flex items-center justify-center gap-2 w-8 h-8 sm:w-auto sm:h-auto sm:px-3.5 sm:py-2 text-xs font-medium text-slate-700 dark:text-slate-200 glass-inset rounded-full hover:bg-white/80 dark:hover:bg-white/10 m3-interactive whitespace-nowrap"
+              className="inline-flex items-center justify-center gap-1.5 w-8 h-8 sm:w-auto sm:h-auto sm:px-2.5 xl:px-3.5 sm:py-2 text-xs font-medium text-slate-700 dark:text-slate-200 glass-inset rounded-full hover:bg-white/80 dark:hover:bg-white/10 m3-interactive whitespace-nowrap shrink-0"
             >
               <Search className="w-3.5 h-3.5 text-slate-500 dark:text-slate-400" />
-              <span className="hidden sm:inline">Search repositories</span>
-              <kbd className="hidden lg:inline font-mono text-[10px] text-slate-500 dark:text-slate-400 ml-0.5">
+              <span className="hidden xl:inline">Search repositories</span>
+              <span className="hidden sm:inline xl:hidden">Search</span>
+              <kbd className="hidden xl:inline font-mono text-[10px] text-slate-500 dark:text-slate-400 ml-0.5">
                 ⌘K
               </kbd>
             </button>
@@ -1154,7 +1158,7 @@ export default function App() {
               onClick={() =>
                 setBookmarksModalState({ open: true, collectionId: 'all' })
               }
-              className={`inline-flex items-center gap-1 sm:gap-1.5 px-2 sm:px-3 py-1.5 sm:py-2 text-xs font-semibold rounded-full m3-interactive whitespace-nowrap ${
+              className={`inline-flex items-center gap-1 sm:gap-1.5 px-1.5 sm:px-2.5 py-1.5 sm:py-2 text-xs font-semibold rounded-full m3-interactive whitespace-nowrap shrink-0 ${
                 bookmarkStore.bookmarks.length > 0
                   ? 'bg-[var(--accent-soft)] text-[var(--accent)] ring-1 ring-[var(--accent-border)]'
                   : 'glass-inset text-slate-700 dark:text-slate-200 hover:bg-white/80 dark:hover:bg-white/10'
@@ -1194,10 +1198,10 @@ export default function App() {
               onClick={() => setPreferencesOpen(true)}
               aria-label="Open desktop preferences"
               title="Desktop preferences"
-              className="inline-flex items-center justify-center w-8 h-8 sm:w-auto sm:h-auto sm:px-2.5 sm:py-2 rounded-full glass-inset text-slate-700 dark:text-slate-200 hover:bg-white/80 dark:hover:bg-white/10 m3-interactive"
+              className="inline-flex items-center justify-center w-8 h-8 sm:w-auto sm:h-auto sm:px-2.5 sm:py-2 rounded-full glass-inset text-slate-700 dark:text-slate-200 hover:bg-white/80 dark:hover:bg-white/10 m3-interactive shrink-0"
             >
               <Settings2 className="w-3.5 h-3.5" aria-hidden="true" />
-              <span className="hidden lg:inline ml-1.5">Preferences</span>
+              <span className="hidden xl:inline ml-1.5">Preferences</span>
             </button>
 
             {/* Material 3 Expressive Liquid Glass Dark Mode Toggle */}

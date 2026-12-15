@@ -25,6 +25,12 @@ export function TeamAdmin() {
     setError(null);
     try {
       const response = await fetch('/api/admin/users');
+      const contentType = response.headers.get('content-type') || '';
+      if (!contentType.includes('application/json')) {
+        setUsers([]);
+        setStatus('Admin user management requires the Docuverse API server (unavailable in static preview).');
+        return;
+      }
       const payload = (await response.json()) as { users?: TeamUser[]; error?: string };
       if (!response.ok) throw new Error(payload.error || `HTTP ${response.status}`);
       setUsers(Array.isArray(payload.users) ? payload.users : []);
@@ -113,6 +119,8 @@ export function TeamAdmin() {
           <input
             type="email"
             required
+            autoComplete="email"
+            spellCheck={false}
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             className="mt-1 w-full rounded-lg border border-slate-300 dark:border-white/15 bg-white dark:bg-slate-900 px-3 py-2 text-sm"
@@ -124,6 +132,7 @@ export function TeamAdmin() {
             type="password"
             required
             minLength={12}
+            autoComplete="new-password"
             value={password}
             onChange={(e) => setPassword(e.target.value)}
             className="mt-1 w-full rounded-lg border border-slate-300 dark:border-white/15 bg-white dark:bg-slate-900 px-3 py-2 text-sm"

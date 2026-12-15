@@ -329,6 +329,7 @@ export function SearchWorkspace({
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             onKeyDown={(e) => {
+              if (e.nativeEvent.isComposing || e.keyCode === 229) return;
               if (e.key === 'Enter' && query.trim()) {
                 e.preventDefault();
                 commitSearchQuery(query);
