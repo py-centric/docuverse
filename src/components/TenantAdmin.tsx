@@ -24,6 +24,11 @@ export function TenantAdmin() {
     setError(null);
     try {
       const response = await fetch('/api/admin/tenants');
+      const ct = response.headers.get('content-type') || '';
+      if (!ct.includes('application/json')) {
+        setTenants([]);
+        return;
+      }
       const payload = (await response.json()) as { tenants?: Tenant[]; error?: string };
       if (!response.ok) throw new Error(payload.error || `HTTP ${response.status}`);
       setTenants(Array.isArray(payload.tenants) ? payload.tenants : []);

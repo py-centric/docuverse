@@ -1116,7 +1116,7 @@ export default function App() {
       {/* Main Column */}
       <div className="flex-1 min-w-0 flex flex-col">
         {/* Floating Liquid Glass App Bar */}
-        <header className="sticky top-3 z-30 mx-2 sm:mx-5 mt-3 min-h-14 py-1 sm:py-0 px-2 sm:px-4 rounded-full glass-topbar flex items-center justify-between gap-1.5 sm:gap-3 max-w-[calc(100vw-1rem)] sm:max-w-none">
+        <header className="sticky top-3 z-30 mx-2 sm:mx-5 mt-3 min-h-14 py-1.5 sm:py-0 px-2.5 sm:px-4 rounded-2xl sm:rounded-full glass-topbar flex flex-wrap sm:flex-nowrap items-center justify-between gap-1.5 sm:gap-3 max-w-[calc(100vw-1rem)] sm:max-w-none">
           <div className="flex items-center gap-1 sm:gap-2.5 min-w-0 shrink">
             <button
               type="button"
@@ -1134,7 +1134,7 @@ export default function App() {
             </span>
           </div>
 
-          <div className="flex items-center gap-1 sm:gap-1.5 min-w-0 shrink-0 overflow-x-auto no-scrollbar">
+          <div className="flex flex-wrap sm:flex-nowrap items-center justify-end gap-1 sm:gap-1.5 min-w-0 flex-1 sm:flex-initial">
             <button
               type="button"
               aria-label="Search repositories"
